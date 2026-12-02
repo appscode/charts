@@ -2,6 +2,46 @@ apiVersion: v1
 entries:
   cloud-platform:
   - apiVersion: v2
+    appVersion: v0.5.0-alpha.4
+    created: "2026-12-02T16:57:09.567684853Z"
+    dependencies:
+    - condition: gateway-api.enabled
+      name: gateway-api
+      repository: oci://ghcr.io/appscode-charts
+      version: v2025.3.14
+    - condition: cert-manager.enabled
+      name: cert-manager
+      repository: oci://ghcr.io/appscode-charts
+      version: v1.19.2
+    - condition: service-gateway.enabled
+      name: service-gateway
+      repository: oci://ghcr.io/appscode-charts
+      version: v2026.2.16
+    - condition: cadence.enabled
+      name: cadence
+      repository: https://cadence-workflow.github.io/cadence-charts
+      version: 1.1.0
+    - condition: casdoor.enabled
+      name: casdoor
+      repository: oci://ghcr.io/casdoor/helm-charts
+      version: 4.29.0
+    description: Cloud Platform full-stack Helm chart - backend, Cadence, Casdoor,
+      PostgreSQL, Redis, and UI
+    digest: ebfb32e7af1fe300dfb1c629b4650ee897293e2ea8daad7060487f075caa69c1
+    home: https://github.com/appscode-cloud/cloud-platform
+    keywords:
+    - cloud-platform
+    - cadence
+    - casdoor
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: cloud-platform
+    type: application
+    urls:
+    - https://charts.appscode.com/testing/cloud-platform/cloud-platform-v0.5.0-alpha.4.tgz
+    version: v0.5.0-alpha.4
+  - apiVersion: v2
     appVersion: v0.5.0-alpha.3
     created: "2026-12-02T16:14:07.785675089Z"
     dependencies:
@@ -2486,4 +2526,4 @@ entries:
     urls:
     - https://charts.appscode.com/testing/voyager-crds/voyager-crds-v2021.04.20-beta.2.tgz
     version: v2021.04.20-beta.2
-generated: "2026-12-02T16:14:07.749765677Z"
+generated: "2026-12-02T16:57:09.534264628Z"
