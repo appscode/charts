@@ -8770,7 +8770,7 @@ entries:
   ace-user-roles:
   - apiVersion: v2
     appVersion: v2026.6.12
-    created: "2026-11-30T15:50:54.93589201Z"
+    created: "2026-12-09T09:02:36.124146594Z"
     description: A Helm chart for ACE user roles
     digest: d85e6d91ed474d52bb59e96c490c8e6f1290120a773019719aebd783dafc2e71
     icon: https://cdn.appscode.com/images/products/kubeops/icons/android-icon-192x192.png
@@ -10008,7 +10008,7 @@ entries:
   application-crds:
   - apiVersion: v2
     appVersion: v0.8.3
-    created: "2026-11-30T15:50:54.936107878Z"
+    created: "2026-12-09T09:02:36.124327691Z"
     description: Kubernetes Application CRDs
     digest: 28659a7a4713f2df5f01cefbc4711aa818efcbbe40a6b60b054ae55588c94852
     home: https://github.com/kmodules/application
@@ -13290,7 +13290,7 @@ entries:
       charts.openshift.io/name: cattleset
     apiVersion: v1
     appVersion: v0.0.1
-    created: "2026-11-30T15:50:54.937887051Z"
+    created: "2026-12-09T09:02:36.125309864Z"
     description: CattleSet Operator by AppsCode
     digest: cbbd85af683407711877e83348925f7d979919563351328008b369bce8d9be16
     home: https://kubedb.com
@@ -13308,7 +13308,7 @@ entries:
   cert-manager-crds:
   - apiVersion: v2
     appVersion: v1.18.2
-    created: "2026-11-30T15:50:54.938456271Z"
+    created: "2026-12-09T09:02:36.126585944Z"
     description: Jetstack cert-manager CRDs
     digest: 27fc1c334fd78cb95615d0f99ddc012e5a00db96e34cd001752130699a6fccb4
     home: https://cert-manager.io
@@ -13362,7 +13362,7 @@ entries:
       charts.openshift.io/name: cert-manager-csi-driver-cacerts
     apiVersion: v2
     appVersion: v0.6.0
-    created: "2026-11-30T15:50:54.938820586Z"
+    created: "2026-12-09T09:02:36.126944369Z"
     description: A Helm chart for cert-manager-csi-driver-cacerts
     digest: 61b4a47f0565595c8ccdcfcfe4ed6cb01d9a78a553efaa8bc55fef9605650ced
     home: https://github.com/kubeops/csi-driver-cacerts
@@ -14833,7 +14833,7 @@ entries:
   cluster-connector:
   - apiVersion: v2
     appVersion: v0.0.14
-    created: "2026-11-30T15:50:54.93925511Z"
+    created: "2026-12-09T09:02:36.127384265Z"
     description: A Helm chart for cluster-connector
     digest: a6ffe9ee4848f1594d258151554e421be1df09e6ca828645c5a76b9317e0faad
     home: https://github.com/kubeops/cluster-connector
@@ -18176,7 +18176,7 @@ entries:
   config-syncer:
   - apiVersion: v1
     appVersion: v1.0.0
-    created: "2026-11-30T15:50:54.939849436Z"
+    created: "2026-12-09T09:02:36.127950886Z"
     description: Config Syncer by AppsCode
     digest: dfc0ebe41d1045dfaf2d4832c743e970b508946ad487c4328dd014bfc5badb00
     home: https://github.com/kubeops/config-syncer
@@ -18435,7 +18435,7 @@ entries:
       charts.openshift.io/name: config-syncer-manager
     apiVersion: v2
     appVersion: v1.0.0
-    created: "2026-11-30T15:50:54.941217617Z"
+    created: "2026-12-09T09:02:36.128945683Z"
     description: Config Syncer OCM AddOn Manager
     digest: 926f2a3f7092028edd93dfc51cdbde6f5809d168abed195227c8ab1ec55418dc
     home: https://github.com/kubeops/config-syncer
@@ -20179,7 +20179,7 @@ entries:
   dr-controlplane:
   - apiVersion: v2
     appVersion: v0.1.0
-    created: "2026-11-30T15:50:54.942475147Z"
+    created: "2026-12-09T09:02:36.130234245Z"
     description: Common DC failover service. A three data center etcd quorum and an
       OCM control plane that exposes the Kubernetes Lease API as the cross data center
       failover signal, plus the per DC agent and the topology controller.
@@ -20204,7 +20204,7 @@ entries:
   dr-controlplane-agent:
   - apiVersion: v2
     appVersion: v0.1.0
-    created: "2026-11-30T15:50:54.942819839Z"
+    created: "2026-12-09T09:02:36.130996959Z"
     description: OCM addon chart that installs the dr-controlplane per data center
       agent (Deployment, ServiceAccount, Role, RoleBinding) onto a ManagedCluster.
       Rendered by the addon-framework, one release per ManagedCluster, with the cluster
@@ -20540,7 +20540,7 @@ entries:
       charts.openshift.io/name: external-dns-operator
     apiVersion: v2
     appVersion: v0.4.0
-    created: "2026-11-30T15:50:54.943304025Z"
+    created: "2026-12-09T09:02:36.131578425Z"
     description: A Helm chart for External DNS Operator by AppsCode
     digest: 9ec15520590b84c62ed82e8b7ca0535365ca6dbde3cbb6d03c70090f1530a729
     home: https://github.com/kubeops/external-dns-operator
@@ -20686,7 +20686,7 @@ entries:
       charts.openshift.io/name: falco-ui-server
     apiVersion: v1
     appVersion: v0.0.6
-    created: "2026-11-30T15:50:54.944153688Z"
+    created: "2026-12-09T09:02:36.132374755Z"
     description: Falco UI Server by AppsCode
     digest: afc8051e5639dedb2a464b2f81c02087652d30cc05077ec60393259b9ab7e8ec
     home: https://github.com/kubeops/falco-ui-server
@@ -20788,6 +20788,26 @@ entries:
     - https://charts.appscode.com/stable/falco-ui-server/falco-ui-server-v2023.03.23.tgz
     version: v2023.03.23
   fargocd:
+  - annotations:
+      charts.openshift.io/name: fargocd
+    apiVersion: v2
+    appVersion: v0.1.1
+    created: "2026-12-09T09:02:36.133080536Z"
+    description: A Helm chart for FluxCD to ArgoCD Bridge
+    digest: fbda3ec30fb976c1fbefd55f8c0abf6cf95417ec3f976340f20cc1c04bfae600
+    home: https://github.com/appscode-cloud
+    icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: fargocd
+    sources:
+    - https://github.com/appscode-cloud
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/fargocd/fargocd-v2026.12.9.tgz
+    version: v2026.12.9
   - annotations:
       charts.openshift.io/name: fargocd
     apiVersion: v2
@@ -20906,6 +20926,26 @@ entries:
     - https://charts.appscode.com/stable/fargocd/fargocd-v2025.3.14.tgz
     version: v2025.3.14
   fargocd-manager:
+  - annotations:
+      charts.openshift.io/name: fargocd-manager
+    apiVersion: v2
+    appVersion: v0.1.1
+    created: "2026-12-09T09:02:36.134604796Z"
+    description: FluxCD to ArgoCD Bridge OCM AddOn Manager
+    digest: ce388b7a4015fd6cf2ff2c2e8d6ed936ae85d7bae03e7f1f55f158d9cb53e67f
+    home: https://github.com/kubeops/fargocd
+    icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
+    kubeVersion: '>=1.29.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: fargocd-manager
+    sources:
+    - https://github.com/kubeops/fargocd
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/fargocd-manager/fargocd-manager-v2026.12.9.tgz
+    version: v2026.12.9
   - annotations:
       charts.openshift.io/name: fargocd-manager
     apiVersion: v2
@@ -21202,7 +21242,7 @@ entries:
   gatekeeper-grafana-dashboards:
   - apiVersion: v2
     appVersion: v2023.10.1
-    created: "2026-11-30T15:50:54.946903353Z"
+    created: "2026-12-09T09:02:36.135055614Z"
     description: A Helm chart for Gatekeeper Grafana Dashboards
     digest: 550084f8546be32122b9402329d18b49d6fde30b2bafab6f915b3bea7a5ae877
     home: https://github.com/appscode/grafana-dashboards
@@ -21237,7 +21277,7 @@ entries:
   gatekeeper-library:
   - apiVersion: v2
     appVersion: v0.0.1
-    created: "2026-11-30T15:50:54.948005004Z"
+    created: "2026-12-09T09:02:36.136146768Z"
     description: A Helm chart for OPA Gatekeeper Library
     digest: ac6d20706fcf4d5a0fceaf4dcfc9f32df450a11f623514ff17b35305bc84b772
     home: https://github.com/kubeops/installer
@@ -24504,7 +24544,7 @@ entries:
   kmodules-crds:
   - apiVersion: v2
     appVersion: v0.25.1
-    created: "2026-11-30T15:50:54.948239728Z"
+    created: "2026-12-09T09:02:36.136373504Z"
     description: Shared Kubernetes Custom Resource Definitions for AppsCode Projects
     digest: 79305098d0c4b57ec009c5f22bf5cdf692d2ac7497f8cb286320d8ba6ced959e
     home: https://appscode.com
@@ -24851,7 +24891,7 @@ entries:
       charts.openshift.io/name: kube-ui-server
     apiVersion: v2
     appVersion: v0.10.0
-    created: "2026-11-30T15:50:54.949371911Z"
+    created: "2026-12-09T09:02:36.137492495Z"
     dependencies:
     - condition: ace-user-roles.enabled
       name: ace-user-roles
@@ -73787,7 +73827,7 @@ entries:
   opencost-grafana-dashboards:
   - apiVersion: v2
     appVersion: v2023.10.1
-    created: "2026-11-30T15:50:54.949796925Z"
+    created: "2026-12-09T09:02:36.137891156Z"
     description: A Helm chart for Opencost Grafana Dashboards
     digest: b6a9451491188ebdb6b2bbbb4e89734831629bfa25ed856af54af36da28006a4
     home: https://github.com/appscode/grafana-dashboards
@@ -73988,7 +74028,7 @@ entries:
       charts.openshift.io/name: operator-shard-manager
     apiVersion: v2
     appVersion: v0.0.6
-    created: "2026-11-30T15:50:54.950803884Z"
+    created: "2026-12-09T09:02:36.138465778Z"
     description: A Helm chart for OpenShift
     digest: da05ed5cba53c7c8751e82075bd1091010c2173ebaa35850e78e385d8e869f68
     home: https://github.com/appscode-cloud
@@ -75881,7 +75921,7 @@ entries:
       charts.openshift.io/name: panopticon
     apiVersion: v2
     appVersion: v0.0.24
-    created: "2026-11-30T15:50:54.952057265Z"
+    created: "2026-12-09T09:02:36.140113108Z"
     dependencies:
     - condition: ace-user-roles.enabled
       name: ace-user-roles
@@ -76561,7 +76601,7 @@ entries:
       charts.openshift.io/name: petset
     apiVersion: v1
     appVersion: v0.2.0
-    created: "2026-11-30T15:50:54.952967673Z"
+    created: "2026-12-09T09:02:36.141014595Z"
     description: Petset Operator by AppsCode
     digest: ebc9300dde844329fee07054fdc0717a9e9b40e6fe592d7fd29883d39fd7dfe6
     home: https://kubedb.com
@@ -77013,7 +77053,7 @@ entries:
       charts.openshift.io/name: pgoutbox
     apiVersion: v2
     appVersion: v0.0.4
-    created: "2026-11-30T15:50:54.953855728Z"
+    created: "2026-12-09T09:02:36.141913035Z"
     description: PgOutbox by AppsCode
     digest: 6693ad320ad975bec84c9be6419ff2341d62fadf0acdbf3475fb370d5b288527
     home: https://kubedb.com/
@@ -82117,7 +82157,7 @@ entries:
   prometheus-operator-crds:
   - apiVersion: v2
     appVersion: v0.60.1
-    created: "2026-11-30T15:50:54.956893947Z"
+    created: "2026-12-09T09:02:36.14509629Z"
     description: Prometheus Operator CRDs
     digest: e87c940ce63c142e93b8d3981a04b4a29763335490f681e684e943a736fbf6f0
     home: https://github.com/prometheus-operator/prometheus-operator
@@ -83579,7 +83619,7 @@ entries:
       charts.openshift.io/name: scanner
     apiVersion: v1
     appVersion: v0.1.0
-    created: "2026-11-30T15:50:54.95841763Z"
+    created: "2026-12-09T09:02:36.146294776Z"
     description: Docker Image Scanner by AppsCode
     digest: b66189cc154a2b019a038e3f602a67a25feb49a6af745744a041222a5f23d51b
     home: https://github.com/kubeops/scanner
@@ -87395,6 +87435,26 @@ entries:
     - https://charts.appscode.com/stable/service-vault/service-vault-v2024.2.11.tgz
     version: v2024.2.11
   sidekick:
+  - annotations:
+      charts.openshift.io/name: sidekick
+    apiVersion: v2
+    appVersion: v0.0.17
+    created: "2026-12-09T09:02:36.14707685Z"
+    description: A Helm chart for Sidekick Operator by AppsCode
+    digest: 30371622a5a5a52a93caad51dec0dd35c5366e48bf2b54c6a84d7f7cb42fc638
+    home: https://github.com/kubeops/sidekick
+    icon: https://cdn.appscode.com/images/products/searchlight/icons/android-icon-192x192.png
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: sidekick
+    sources:
+    - https://github.com/kubeops/sidekick
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/sidekick/sidekick-v2026.12.9.tgz
+    version: v2026.12.9
   - annotations:
       charts.openshift.io/name: sidekick
     apiVersion: v2
@@ -100442,7 +100502,7 @@ entries:
       charts.openshift.io/name: storage-metrics-server
     apiVersion: v1
     appVersion: v0.1.0
-    created: "2026-11-30T15:50:54.959769984Z"
+    created: "2026-12-09T09:02:36.147650442Z"
     description: Kubernetes Storage Metrics API server by AppsCode
     digest: f1851fb541b17b7240c382393e2392de75d1211df0f47bfc45d0e8cda2a1e7f9
     home: https://github.com/kubeops/storage-metrics-server
@@ -100468,7 +100528,7 @@ entries:
       charts.openshift.io/name: supervisor
     apiVersion: v2
     appVersion: v0.0.12
-    created: "2026-11-30T15:50:54.960411148Z"
+    created: "2026-12-09T09:02:36.148450641Z"
     description: A Helm chart for Supervisor by AppsCode
     digest: 6595d4ef4b8bb64b4550d78be37ec18e66eb76c777c2c223b2e1e08d76c272ed
     home: https://github.com/kubeops/supervisor
@@ -100940,7 +101000,7 @@ entries:
       charts.openshift.io/name: taskqueue
     apiVersion: v2
     appVersion: v0.0.3
-    created: "2026-11-30T15:50:54.960901686Z"
+    created: "2026-12-09T09:02:36.14902517Z"
     description: A Helm chart for TaskQueue
     digest: f0626ff4055f0d691473bf31471c70c72bb27ceb02a7e7b6002d1c3acc4d91c2
     home: https://github.com/appscode-cloud
@@ -101604,7 +101664,7 @@ entries:
   vcd-lb-gc:
   - apiVersion: v2
     appVersion: v0.1.0
-    created: "2026-11-30T15:50:54.961902956Z"
+    created: "2026-12-09T09:02:36.149578738Z"
     description: VCD Load Balancer Garbage Collector by AppsCode
     digest: 363898a8946c10385c3299942e94d7a99f433256d8ac4aff2c0d24cd4bde4703
     home: https://github.com/kubeops/vcd-lb-gc
@@ -104069,4 +104129,4 @@ entries:
     urls:
     - https://charts.appscode.com/stable/zookeeper-alerts/zookeeper-alerts-v2024.2.14.tgz
     version: v2024.2.14
-generated: "2026-12-09T08:44:37.704683449Z"
+generated: "2026-12-09T09:02:36.123756912Z"
