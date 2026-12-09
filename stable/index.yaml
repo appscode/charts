@@ -69242,10 +69242,32 @@ entries:
     urls:
     - https://charts.appscode.com/stable/kubevault-webhook-server/kubevault-webhook-server-v0.8.0.tgz
     version: v0.8.0
+  kubevirt-cloud-controller-manager:
+  - apiVersion: v2
+    appVersion: v0.2.0-ac
+    created: "2026-12-09T08:44:37.705150889Z"
+    description: A Helm chart for deploying Kubevirt Cloud Controller Manager
+    digest: 7615f5b86ebf961172ebd0753407fac25131bfe1f3f89b4ff74a609bf3d91eac
+    home: https://github.com/kontainercloud/cloud-provider-kubevirt
+    icon: https://cdn.appscode.com/images/products/kubed/icons/android-icon-192x192.png
+    keywords:
+    - kubevirt
+    - cloud-controller-manager
+    - kubernetes
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubevirt-cloud-controller-manager
+    sources:
+    - https://github.com/kontainercloud/cloud-provider-kubevirt
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubevirt-cloud-controller-manager/kubevirt-cloud-controller-manager-v0.2.0-ac.tgz
+    version: v0.2.0-ac
   kubevirt-infra-csi-driver:
   - apiVersion: v2
     appVersion: v0.1.0
-    created: "2026-11-16T11:53:47.205466322Z"
+    created: "2026-12-09T08:44:37.705566932Z"
     description: A Helm chart for KubeVirt infra csi-driver
     digest: b90c432628c27880b4be8930ffe44cbe87f09b8a5ab39f2e1d472ae9ee9bfecf
     home: https://github.com/kontainercloud/csi-driver
@@ -69263,7 +69285,7 @@ entries:
   kubevirt-tenant-csi-driver:
   - apiVersion: v2
     appVersion: v0.1.0
-    created: "2026-11-16T11:53:47.206091959Z"
+    created: "2026-12-09T08:44:37.706021918Z"
     description: A Helm chart for KubeVirt tenant csi-driver
     digest: 0faa19bde598f7d3fb05698c465e844af5a9f3690ecf71aeb96fe155b83bd5ca
     home: https://github.com/kontainercloud/csi-driver
@@ -70086,7 +70108,7 @@ entries:
   loadbalancer-controller:
   - apiVersion: v2
     appVersion: v0.2.0-ac
-    created: "2026-11-16T11:53:47.217960092Z"
+    created: "2026-12-09T08:44:37.71570126Z"
     description: A Helm chart for the LoadBalancer Controller (loadbalancer-controller
       + keepalived-grpc)
     digest: bcafc0af310c791c76379c86dcdf16feb4ca69e26ff2645209c86f4ba744ca24
@@ -73883,6 +73905,42 @@ entries:
     urls:
     - https://charts.appscode.com/stable/openfga-alerts/openfga-alerts-v2025.6.30.tgz
     version: v2025.6.30
+  openstack-cinder-csi:
+  - apiVersion: v2
+    appVersion: v1.36.0
+    created: "2026-12-09T08:44:37.716424425Z"
+    description: Cinder CSI Chart for OpenStack
+    digest: ff9603f83714ca1b40f27834ce38db6cfc29de6cf461a9d0f82aa22366612564
+    home: https://github.com/kubernetes/cloud-provider-openstack
+    icon: https://github.com/kubernetes/kubernetes/blob/master/logo/logo.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: openstack-cinder-csi
+    sources:
+    - https://github.com/kubernetes/cloud-provider-openstack/pull/3067
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/openstack-cinder-csi/openstack-cinder-csi-v0.1.0.tgz
+    version: v0.1.0
+  openstack-cloud-controller-manager:
+  - apiVersion: v2
+    appVersion: v0.2.0-ac
+    created: "2026-12-09T08:44:37.716911196Z"
+    description: Openstack Cloud Controller Manager Helm Chart
+    digest: f1a350f138ae1aa93097e50a42f8c8bfb5576cb4568780e4014d357912036976
+    home: https://github.com/kontainercloud/cloud-provider-openstack
+    icon: https://object-storage-ca-ymq-1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-images-prod/openstack-logo/OpenStack-Logo-Vertical.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: openstack-cloud-controller-manager
+    sources:
+    - https://github.com/kontainercloud/cloud-provider-openstack
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/openstack-cloud-controller-manager/openstack-cloud-controller-manager-v0.2.0-ac.tgz
+    version: v0.2.0-ac
   opentelemetry-kube-stack:
   - apiVersion: v2
     appVersion: 0.144.0
@@ -104011,4 +104069,4 @@ entries:
     urls:
     - https://charts.appscode.com/stable/zookeeper-alerts/zookeeper-alerts-v2024.2.14.tgz
     version: v2024.2.14
-generated: "2026-11-30T15:50:54.935406611Z"
+generated: "2026-12-09T08:44:37.704683449Z"
