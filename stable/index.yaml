@@ -59168,6 +59168,47 @@ entries:
   - annotations:
       charts.openshift.io/name: kubestash
     apiVersion: v2
+    appVersion: v2026.12.15
+    created: "2026-12-13T14:07:19.623284772Z"
+    dependencies:
+    - condition: kubestash-operator.enabled
+      name: kubestash-operator
+      repository: file://../kubestash-operator
+      version: v0.33.0
+    - condition: kubestash-catalog.enabled
+      name: kubestash-catalog
+      repository: file://../kubestash-catalog
+      version: v2026.12.15
+    - condition: kubestash-metrics.enabled
+      name: kubestash-metrics
+      repository: file://../kubestash-metrics
+      version: v2026.12.15
+    - condition: ace-user-roles.enabled
+      name: ace-user-roles
+      repository: oci://ghcr.io/appscode-charts
+      version: v2026.6.12
+    - condition: global.taskQueue.enabled
+      name: taskqueue
+      repository: oci://ghcr.io/appscode-charts
+      version: v2026.2.16
+    description: KubeStash by AppsCode - Backup your Kubernetes native applications
+    digest: 3c959d65c18511fe4143b460fa83312299fdc26f1aec2ea4f179a708ec38ee29
+    home: https://kubestash.com
+    icon: https://cdn.appscode.com/images/products/kubestash/stash-icon.png
+    kubeVersion: '>=1.28.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubestash
+    sources:
+    - https://github.com/kubestash
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubestash/kubestash-v2026.12.15.tgz
+    version: v2026.12.15
+  - annotations:
+      charts.openshift.io/name: kubestash
+    apiVersion: v2
     appVersion: v2026.11.15
     created: "2026-11-22T04:20:20.667507154Z"
     dependencies:
@@ -60698,6 +60739,26 @@ entries:
   - annotations:
       charts.openshift.io/name: kubestash-catalog
     apiVersion: v2
+    appVersion: v2026.12.15
+    created: "2026-12-13T14:07:19.623766301Z"
+    description: KubeStash Catalog by AppsCode - Catalog of KubeStash Addons
+    digest: 31c3b7fae98ee52a3e490d3aeaa51ba367247c97a2ba8807dfb26c1f8e550d42
+    home: https://kubestash.com
+    icon: https://cdn.appscode.com/images/products/stash/stash-community-icon.png
+    kubeVersion: '>=1.28.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubestash-catalog
+    sources:
+    - https://github.com/kuebstash
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubestash-catalog/kubestash-catalog-v2026.12.15.tgz
+    version: v2026.12.15
+  - annotations:
+      charts.openshift.io/name: kubestash-catalog
+    apiVersion: v2
     appVersion: v2026.11.15
     created: "2026-11-22T04:20:20.668028243Z"
     description: KubeStash Catalog by AppsCode - Catalog of KubeStash Addons
@@ -61994,6 +62055,25 @@ entries:
   - annotations:
       charts.openshift.io/name: kubestash-certified-crds
     apiVersion: v2
+    appVersion: v2026.12.15
+    created: "2026-12-13T14:07:19.630567021Z"
+    description: Chart containing only CRDs from kubestash chart
+    digest: 2b3f398adcdae15c05c33cc5f829ff16acd390920de2a1769057ee7e7304a4fc
+    home: https://kubestash.com
+    icon: https://cdn.appscode.com/images/products/kubestash/stash-icon.png
+    kubeVersion: '>=1.28.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubestash-certified-crds
+    sources:
+    - https://github.com/kubestash
+    urls:
+    - https://charts.appscode.com/stable/kubestash-certified-crds/kubestash-certified-crds-2026.12.15.tgz
+    version: 2026.12.15
+  - annotations:
+      charts.openshift.io/name: kubestash-certified-crds
+    apiVersion: v2
     appVersion: v2026.11.15
     created: "2026-11-22T04:20:20.675742366Z"
     description: Chart containing only CRDs from kubestash chart
@@ -62296,6 +62376,26 @@ entries:
     - https://charts.appscode.com/stable/kubestash-certified-crds/kubestash-certified-crds-2026.1.8-rc.0.tgz
     version: 2026.1.8-rc.0
   kubestash-metrics:
+  - annotations:
+      charts.openshift.io/name: kubestash-metrics
+    apiVersion: v2
+    appVersion: v2026.12.15
+    created: "2026-12-13T14:07:19.630846751Z"
+    description: KubeStash State Metrics
+    digest: 3381a24395e9849dea3e5a5e695caaf4bf871cf8bdc425c53a2ecc5c645fbcde
+    home: https://kubestash.com
+    icon: https://cdn.appscode.com/images/products/stash/stash-community-icon.png
+    kubeVersion: '>=1.28.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubestash-metrics
+    sources:
+    - https://github.com/kuebstash
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubestash-metrics/kubestash-metrics-v2026.12.15.tgz
+    version: v2026.12.15
   - annotations:
       charts.openshift.io/name: kubestash-metrics
     apiVersion: v2
@@ -62929,6 +63029,25 @@ entries:
     - https://charts.appscode.com/stable/kubestash-metrics/kubestash-metrics-v2024.4.27.tgz
     version: v2024.4.27
   kubestash-operator:
+  - annotations:
+      charts.openshift.io/name: kubestash-operator
+    apiVersion: v1
+    appVersion: v0.33.0
+    created: "2026-12-13T14:07:19.637932797Z"
+    description: KubeStash, Kubernetes native backup operator by AppsCode
+    digest: c907751cf3ea98216a1ba7a9857f3e2ce8215f8576bee0c0b346e108dcbf9c8f
+    home: https://kubestash.com/
+    icon: https://cdn.appscode.com/images/products/stash/kubestash-operator-icon.png
+    kubeVersion: '>=1.28.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubestash-operator
+    sources:
+    - https://github.com/stashed
+    urls:
+    - https://charts.appscode.com/stable/kubestash-operator/kubestash-operator-v0.33.0.tgz
+    version: v0.33.0
   - annotations:
       charts.openshift.io/name: kubestash-operator
     apiVersion: v1
@@ -63723,6 +63842,39 @@ entries:
   - annotations:
       charts.openshift.io/name: kubestash-opscenter
     apiVersion: v2
+    appVersion: v2026.12.15
+    created: "2026-12-13T14:07:19.639377683Z"
+    dependencies:
+    - condition: kubestash-metrics.enabled
+      name: kubestash-metrics
+      repository: file://../kubestash-metrics
+      version: v2026.12.15
+    - condition: kubestash-ui-server.enabled
+      name: kubestash-ui-server
+      repository: file://../kubestash-ui-server
+      version: v0.5.0
+    - condition: ace-user-roles.enabled
+      name: ace-user-roles
+      repository: oci://ghcr.io/appscode-charts
+      version: v2026.6.12
+    description: KubeStash Opscenter by AppsCode
+    digest: caa5027c8dde1e5b8e1f3255bee02ad3060efdd38d16a50bc18957816c2e9043
+    home: https://kubestash.com
+    icon: https://cdn.appscode.com/images/products/kubestash/stash-icon.png
+    kubeVersion: '>=1.28.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubestash-opscenter
+    sources:
+    - https://github.com/kubestash
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubestash-opscenter/kubestash-opscenter-v2026.12.15.tgz
+    version: v2026.12.15
+  - annotations:
+      charts.openshift.io/name: kubestash-opscenter
+    apiVersion: v2
     appVersion: v2026.11.15
     created: "2026-11-22T04:20:20.683998692Z"
     dependencies:
@@ -63889,6 +64041,26 @@ entries:
     - https://charts.appscode.com/stable/kubestash-presets/kubestash-presets-v2023.03.23.tgz
     version: v2023.03.23
   kubestash-ui-server:
+  - annotations:
+      charts.openshift.io/name: kubestash-ui-server
+    apiVersion: v2
+    appVersion: v0.5.0
+    created: "2026-12-13T14:07:19.63992307Z"
+    description: A Helm chart for kubestash-ui-server by AppsCode
+    digest: 1a6824e0277f1ecae8d071492b2203a5013346a86d6ff45e0b7f85abfcc2b38c
+    home: https://kubestash.com
+    icon: https://cdn.appscode.com/images/products/kubestash/stash-icon.png
+    kubeVersion: '>=1.28.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubestash-ui-server
+    sources:
+    - https://github.com/kubestash/ui-server
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubestash-ui-server/kubestash-ui-server-v0.5.0.tgz
+    version: v0.5.0
   - annotations:
       charts.openshift.io/name: kubestash-ui-server
     apiVersion: v2
@@ -104129,4 +104301,4 @@ entries:
     urls:
     - https://charts.appscode.com/stable/zookeeper-alerts/zookeeper-alerts-v2024.2.14.tgz
     version: v2024.2.14
-generated: "2026-12-09T09:02:36.123756912Z"
+generated: "2026-12-13T14:07:19.611736254Z"
