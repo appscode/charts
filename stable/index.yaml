@@ -26383,6 +26383,91 @@ entries:
   - annotations:
       charts.openshift.io/name: kubedb
     apiVersion: v2
+    appVersion: v2026.12.15
+    created: "2026-12-14T15:26:43.46610338Z"
+    dependencies:
+    - condition: petset.enabled
+      name: petset
+      repository: oci://ghcr.io/appscode-charts
+      version: v2026.9.18
+    - condition: operator-shard-manager.enabled
+      name: operator-shard-manager
+      repository: oci://ghcr.io/appscode-charts
+      version: v2026.6.22
+    - condition: sidekick.enabled
+      name: sidekick
+      repository: oci://ghcr.io/appscode-charts
+      version: v2026.6.22
+    - condition: supervisor.enabled
+      name: supervisor
+      repository: oci://ghcr.io/appscode-charts
+      version: v2026.2.16
+    - condition: kubedb-crd-manager.enabled
+      name: kubedb-crd-manager
+      repository: file://../kubedb-crd-manager
+      version: v0.25.0
+    - condition: kubedb-provisioner.enabled
+      name: kubedb-provisioner
+      repository: file://../kubedb-provisioner
+      version: v0.70.0
+    - condition: kubedb-ops-manager.enabled
+      name: kubedb-ops-manager
+      repository: file://../kubedb-ops-manager
+      version: v0.57.0
+    - condition: kubedb-autoscaler.enabled
+      name: kubedb-autoscaler
+      repository: file://../kubedb-autoscaler
+      version: v0.55.0
+    - condition: kubedb-schema-manager.enabled
+      name: kubedb-schema-manager
+      repository: file://../kubedb-schema-manager
+      version: v0.46.0
+    - condition: kubedb-webhook-server.enabled
+      name: kubedb-webhook-server
+      repository: file://../kubedb-webhook-server
+      version: v0.46.0
+    - condition: kubedb-metrics.enabled
+      name: kubedb-metrics
+      repository: file://../kubedb-metrics
+      version: v2026.12.15
+    - condition: kubedb-catalog.enabled
+      name: kubedb-catalog
+      repository: file://../kubedb-catalog
+      version: v2026.12.15
+    - condition: kubedb-kubestash-catalog.enabled
+      name: kubedb-kubestash-catalog
+      repository: file://../kubedb-kubestash-catalog
+      version: v2026.12.15
+    - condition: kubedb-crd-manager.installGitOpsCRDs
+      name: kubedb-gitops
+      repository: file://../kubedb-gitops
+      version: v0.18.0
+    - condition: kubedb-courier.enabled
+      name: kubedb-courier
+      repository: file://../kubedb-courier
+      version: v0.10.0
+    - condition: ace-user-roles.enabled
+      name: ace-user-roles
+      repository: oci://ghcr.io/appscode-charts
+      version: v2026.6.12
+    description: KubeDB by AppsCode - Production ready databases on Kubernetes
+    digest: f2718e4bf8899b11969c2c1b4d820a4b944a016b2a049c3f2dfaf4cdb75c4f83
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb
+    sources:
+    - https://github.com/kubedb
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubedb/kubedb-v2026.12.15.tgz
+    version: v2026.12.15
+  - annotations:
+      charts.openshift.io/name: kubedb
+    apiVersion: v2
     appVersion: v2026.11.15
     created: "2026-11-14T04:48:48.590350514Z"
     dependencies:
@@ -31913,6 +31998,30 @@ entries:
   - annotations:
       charts.openshift.io/name: kubedb-autoscaler
     apiVersion: v2
+    appVersion: v0.55.0
+    created: "2026-12-14T15:26:43.467584504Z"
+    dependencies:
+    - condition: storage-metrics-server.enabled
+      name: storage-metrics-server
+      repository: oci://ghcr.io/appscode-charts
+      version: v0.1.0
+    description: KubeDB Autoscaler by AppsCode - Autoscale KubeDB operated Databases
+    digest: 1dc0350c214f4a31ddcaea4c9f9946e6b3813fc397c579e2d00f4ca70e5f2c85
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb-autoscaler
+    sources:
+    - https://github.com/kubedb
+    urls:
+    - https://charts.appscode.com/stable/kubedb-autoscaler/kubedb-autoscaler-v0.55.0.tgz
+    version: v0.55.0
+  - annotations:
+      charts.openshift.io/name: kubedb-autoscaler
+    apiVersion: v2
     appVersion: v0.54.0
     created: "2026-11-14T04:48:48.591764612Z"
     dependencies:
@@ -33363,6 +33472,25 @@ entries:
     - https://charts.appscode.com/stable/kubedb-autoscaler/kubedb-autoscaler-v0.1.0-rc.0.tgz
     version: v0.1.0-rc.0
   kubedb-catalog:
+  - annotations:
+      charts.openshift.io/name: kubedb-catalog
+    apiVersion: v2
+    appVersion: v2026.12.15
+    created: "2026-12-14T15:26:43.472944286Z"
+    description: KubeDB Catalog by AppsCode - Catalog for database versions
+    digest: 9fb6c017db1f7ea3446e1f034d9af65c2b69afcd0b0924b10785aeb137729f46
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb-catalog
+    sources:
+    - https://github.com/kubedb
+    urls:
+    - https://charts.appscode.com/stable/kubedb-catalog/kubedb-catalog-v2026.12.15.tgz
+    version: v2026.12.15
   - annotations:
       charts.openshift.io/name: kubedb-catalog
     apiVersion: v2
@@ -36196,6 +36324,25 @@ entries:
   - annotations:
       charts.openshift.io/name: kubedb-certified-crds
     apiVersion: v2
+    appVersion: v2026.12.15
+    created: "2026-12-14T15:26:43.477885627Z"
+    description: Chart containing only CRDs from kubedb chart
+    digest: 8a20623435b61d52b93444319cdccd8f9852316bd723f5af39dceb8e279f2ede
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb-certified-crds
+    sources:
+    - https://github.com/kubedb
+    urls:
+    - https://charts.appscode.com/stable/kubedb-certified-crds/kubedb-certified-crds-2026.12.15.tgz
+    version: 2026.12.15
+  - annotations:
+      charts.openshift.io/name: kubedb-certified-crds
+    apiVersion: v2
     appVersion: v2026.11.15
     created: "2026-11-14T04:48:48.600348323Z"
     description: Chart containing only CRDs from kubedb chart
@@ -36710,6 +36857,26 @@ entries:
   - annotations:
       charts.openshift.io/name: kubedb-courier
     apiVersion: v2
+    appVersion: v0.10.0
+    created: "2026-12-14T15:26:43.480481653Z"
+    description: A Helm chart for Kubernetes
+    digest: 9084f6c00b17bddd4aaf46a65df28966efd1eb12dd11a31e52a578aeb14675d3
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb-courier
+    sources:
+    - https://github.com/kubedb/courier
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubedb-courier/kubedb-courier-v0.10.0.tgz
+    version: v0.10.0
+  - annotations:
+      charts.openshift.io/name: kubedb-courier
+    apiVersion: v2
     appVersion: v0.9.0
     created: "2026-11-14T04:48:48.602302925Z"
     description: A Helm chart for Kubernetes
@@ -36809,6 +36976,32 @@ entries:
     version: v0.6.0
   kubedb-courier-addon-manager:
   - apiVersion: v2
+    appVersion: v0.10.0
+    created: "2026-12-14T15:26:43.481481655Z"
+    description: 'Hub-side KubeDB Courier addon manager. It installs the kubedb-courier
+      manager Deployment, the hub RBAC it needs, and registers the courier Open Cluster
+      Management addon so the per-cluster branch operator (kubedb-courier run) rolls
+      out to managed clusters. Same-cluster branches do not need this chart; it is
+      the cross-cluster (BranchWork over OCM) control plane. '
+    digest: c4612379b9bc2b22dad6a555ddd2b24f547ab8103060841ed77e85d9e655793c
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    keywords:
+    - kubedb
+    - courier
+    - branch
+    - open-cluster-management
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb-courier-addon-manager
+    sources:
+    - https://github.com/kubedb/courier
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubedb-courier-addon-manager/kubedb-courier-addon-manager-v0.10.0.tgz
+    version: v0.10.0
+  - apiVersion: v2
     appVersion: v0.9.0
     created: "2026-11-14T04:48:48.603544113Z"
     description: 'Hub-side KubeDB Courier addon manager. It installs the kubedb-courier
@@ -36887,6 +37080,25 @@ entries:
     - https://charts.appscode.com/stable/kubedb-courier-addon-manager/kubedb-courier-addon-manager-v0.7.0-rc.2.tgz
     version: v0.7.0-rc.2
   kubedb-crd-manager:
+  - annotations:
+      charts.openshift.io/name: kubedb-crd-manager
+    apiVersion: v2
+    appVersion: v0.25.0
+    created: "2026-12-14T15:26:43.482022016Z"
+    description: KubeDB CRD Manager by AppsCode
+    digest: fee2f7a4d61204ace6ddb801b5ab45f0dbf8e0f8d22bca48f459cf9aa7282815
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb-crd-manager
+    sources:
+    - https://github.com/kubedb
+    urls:
+    - https://charts.appscode.com/stable/kubedb-crd-manager/kubedb-crd-manager-v0.25.0.tgz
+    version: v0.25.0
   - annotations:
       charts.openshift.io/name: kubedb-crd-manager
     apiVersion: v2
@@ -37691,6 +37903,26 @@ entries:
     - https://charts.appscode.com/stable/kubedb-crd-manager/kubedb-crd-manager-v0.0.2.tgz
     version: v0.0.2
   kubedb-crds:
+  - annotations:
+      charts.openshift.io/name: kubedb-crds
+    apiVersion: v2
+    appVersion: v2026.12.15
+    created: "2026-12-14T15:26:43.574905865Z"
+    description: KubeDB Custom Resource Definitions
+    digest: 83d417fb4caffe4a30df0996b12a22b5096902f6091f5b4a047bfc5c382efea6
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb-crds
+    sources:
+    - https://github.com/kubedb
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubedb-crds/kubedb-crds-v2026.12.15.tgz
+    version: v2026.12.15
   - annotations:
       charts.openshift.io/name: kubedb-crds
     apiVersion: v2
@@ -39188,6 +39420,26 @@ entries:
     - https://charts.appscode.com/stable/kubedb-crds/kubedb-crds-v0.16.2.tgz
     version: v0.16.2
   kubedb-dashboard:
+  - annotations:
+      charts.openshift.io/name: kubedb-dashboard
+    apiVersion: v2
+    appVersion: v0.46.0
+    created: "2026-12-14T15:26:43.575624539Z"
+    description: KubeDB Dashboard by AppsCode
+    digest: 1359a7f3d3418e7febafee2230f75281e134f3e8e0af8ac436775586e880c875
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb-dashboard
+    sources:
+    - https://github.com/kubedb
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubedb-dashboard/kubedb-dashboard-v0.46.0.tgz
+    version: v0.46.0
   - annotations:
       charts.openshift.io/name: kubedb-dashboard
     apiVersion: v2
@@ -40819,6 +41071,26 @@ entries:
   - annotations:
       charts.openshift.io/name: kubedb-gitops
     apiVersion: v2
+    appVersion: v0.18.0
+    created: "2026-12-14T15:26:43.576559795Z"
+    description: KubeDB GitOps operator by AppsCode
+    digest: 15de17ce8e25b7d49b97a3f0a45c927236c1fb002e0cde7735199781641ec49f
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb-gitops
+    sources:
+    - https://github.com/kubedb/gitops
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubedb-gitops/kubedb-gitops-v0.18.0.tgz
+    version: v0.18.0
+  - annotations:
+      charts.openshift.io/name: kubedb-gitops
+    apiVersion: v2
     appVersion: v0.17.0
     created: "2026-11-14T04:48:48.683515098Z"
     description: KubeDB GitOps operator by AppsCode
@@ -41310,6 +41582,26 @@ entries:
     - https://charts.appscode.com/stable/kubedb-gitops/kubedb-gitops-v0.1.0-rc.1.tgz
     version: v0.1.0-rc.1
   kubedb-grafana-dashboards:
+  - annotations:
+      charts.openshift.io/name: kubedb-grafana-dashboards
+    apiVersion: v2
+    appVersion: v2026.12.15
+    created: "2026-12-14T15:26:43.585808068Z"
+    description: A Helm chart for kubedb-grafana-dashboards by AppsCode
+    digest: a0725b6d597c26ebe7b93600597ee68d2ca9cab126839f2c7485f2034eb86cd7
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb-grafana-dashboards
+    sources:
+    - https://github.com/kubedb/installer
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubedb-grafana-dashboards/kubedb-grafana-dashboards-v2026.12.15.tgz
+    version: v2026.12.15
   - annotations:
       charts.openshift.io/name: kubedb-grafana-dashboards
     apiVersion: v2
@@ -42589,6 +42881,26 @@ entries:
   - annotations:
       charts.openshift.io/name: kubedb-kubestash-catalog
     apiVersion: v2
+    appVersion: v2026.12.15
+    created: "2026-12-14T15:26:43.587410923Z"
+    description: KubeStash Catalog by AppsCode - Catalog of KubeStash Addons
+    digest: 4a6e01a2a8dc862d0603a2f6d7b6058a78743e3081c63ebbe4ac711276f77480
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb-kubestash-catalog
+    sources:
+    - https://github.com/kuebstash
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubedb-kubestash-catalog/kubedb-kubestash-catalog-v2026.12.15.tgz
+    version: v2026.12.15
+  - annotations:
+      charts.openshift.io/name: kubedb-kubestash-catalog
+    apiVersion: v2
     appVersion: v2026.11.15
     created: "2026-11-14T04:48:48.699662291Z"
     description: KubeStash Catalog by AppsCode - Catalog of KubeStash Addons
@@ -43505,6 +43817,26 @@ entries:
     - https://charts.appscode.com/stable/kubedb-kubestash-catalog/kubedb-kubestash-catalog-v2023.11.29-rc.0.tgz
     version: v2023.11.29-rc.0
   kubedb-metrics:
+  - annotations:
+      charts.openshift.io/name: kubedb-metrics
+    apiVersion: v2
+    appVersion: v2026.12.15
+    created: "2026-12-14T15:26:43.588429382Z"
+    description: KubeDB State Metrics
+    digest: f245f5d6f39d5bfd9bf784be13f85e77e6810371b5b9f25d11899643e6bc38a1
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb-metrics
+    sources:
+    - https://github.com/kubedb
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubedb-metrics/kubedb-metrics-v2026.12.15.tgz
+    version: v2026.12.15
   - annotations:
       charts.openshift.io/name: kubedb-metrics
     apiVersion: v2
@@ -46006,6 +46338,25 @@ entries:
   - annotations:
       charts.openshift.io/name: kubedb-ops-manager
     apiVersion: v2
+    appVersion: v0.57.0
+    created: "2026-12-14T15:26:43.58944045Z"
+    description: KubeDB Ops Manager by AppsCode - Enterprise features for KubeDB
+    digest: fc1e4136065fa2226e78ca9acb24ffc5e8b258eb708b08573523ddd970646a82
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb-ops-manager
+    sources:
+    - https://github.com/kubedb
+    urls:
+    - https://charts.appscode.com/stable/kubedb-ops-manager/kubedb-ops-manager-v0.57.0.tgz
+    version: v0.57.0
+  - annotations:
+      charts.openshift.io/name: kubedb-ops-manager
+    apiVersion: v2
     appVersion: v0.56.0
     created: "2026-11-14T04:48:48.701504358Z"
     description: KubeDB Ops Manager by AppsCode - Enterprise features for KubeDB
@@ -47175,6 +47526,47 @@ entries:
     - https://charts.appscode.com/stable/kubedb-ops-manager/kubedb-ops-manager-v0.12.0.tgz
     version: v0.12.0
   kubedb-opscenter:
+  - annotations:
+      charts.openshift.io/name: kubedb-opscenter
+    apiVersion: v2
+    appVersion: v2026.12.15
+    created: "2026-12-14T15:26:43.618124339Z"
+    dependencies:
+    - condition: kubedb-metrics.enabled
+      name: kubedb-metrics
+      repository: file://../kubedb-metrics
+      version: v2026.12.15
+    - condition: kubedb-ui-server.enabled
+      name: kubedb-ui-server
+      repository: file://../kubedb-ui-server
+      version: v0.46.0
+    - condition: kubedb-grafana-dashboards.enabled
+      name: kubedb-grafana-dashboards
+      repository: file://../kubedb-grafana-dashboards
+      version: v2026.12.15
+    - condition: kubedb-perses-dashboards.enabled
+      name: kubedb-perses-dashboards
+      repository: file://../kubedb-perses-dashboards
+      version: v2026.12.15
+    - condition: ace-user-roles.enabled
+      name: ace-user-roles
+      repository: oci://ghcr.io/appscode-charts
+      version: v2026.6.12
+    description: KubeDB Opscenter by AppsCode
+    digest: 27ceb2d5b3a1a6b46eba33fb608f5d7ef0949d484ec9e19aa04ffdc9471ad267
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb-opscenter
+    sources:
+    - https://github.com/kubedb
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubedb-opscenter/kubedb-opscenter-v2026.12.15.tgz
+    version: v2026.12.15
   - annotations:
       charts.openshift.io/name: kubedb-opscenter
     apiVersion: v2
@@ -49618,6 +50010,23 @@ entries:
     version: v2021.11.24
   kubedb-perses-dashboards:
   - apiVersion: v2
+    appVersion: v2026.12.15
+    created: "2026-12-14T15:26:43.627366683Z"
+    description: A Helm chart for kubedb-perses-dashboards by AppsCode
+    digest: 2437baca8588439cfd32c05d9d269c692874a52e5bdec475ea4853df82dc77b5
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb-perses-dashboards
+    sources:
+    - https://github.com/kubedb/installer
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubedb-perses-dashboards/kubedb-perses-dashboards-v2026.12.15.tgz
+    version: v2026.12.15
+  - apiVersion: v2
     appVersion: v2026.11.15
     created: "2026-11-14T04:48:48.728360851Z"
     description: A Helm chart for kubedb-perses-dashboards by AppsCode
@@ -49890,6 +50299,23 @@ entries:
     - https://charts.appscode.com/stable/kubedb-perses-dashboards/kubedb-perses-dashboards-v2025.12.31-rc.1.tgz
     version: v2025.12.31-rc.1
   kubedb-provider-aws:
+  - apiVersion: v2
+    appVersion: v0.31.0
+    created: "2026-12-14T15:26:43.628786456Z"
+    description: A Helm chart for KubeDB AWS Provider for Crossplane
+    digest: 3666c1bd627bee3d1d10d13a707a8c738fcb7cc7144ba77ac40e0feb6eef99c1
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb-provider-aws
+    sources:
+    - https://github.com/kubedb/provider-aws
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubedb-provider-aws/kubedb-provider-aws-v2026.12.15.tgz
+    version: v2026.12.15
   - apiVersion: v2
     appVersion: v0.30.0
     created: "2026-11-14T04:48:48.729993847Z"
@@ -50742,6 +51168,23 @@ entries:
     version: v0.0.1
   kubedb-provider-azure:
   - apiVersion: v2
+    appVersion: v0.31.0
+    created: "2026-12-14T15:26:43.631019194Z"
+    description: A Helm chart for KubeDB Azure Provider for Crossplane
+    digest: 872291d985464c53c2bb1c7219f881895fb75a833bd807ef566e622528a4872f
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb-provider-azure
+    sources:
+    - https://github.com/kubedb/provider-azure
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubedb-provider-azure/kubedb-provider-azure-v2026.12.15.tgz
+    version: v2026.12.15
+  - apiVersion: v2
     appVersion: v0.30.0
     created: "2026-11-14T04:48:48.732417827Z"
     description: A Helm chart for KubeDB Azure Provider for Crossplane
@@ -51593,6 +52036,23 @@ entries:
     version: v0.0.1
   kubedb-provider-gcp:
   - apiVersion: v2
+    appVersion: v0.31.0
+    created: "2026-12-14T15:26:43.631779441Z"
+    description: A Helm chart for KubeDB GCP Provider for Crossplane
+    digest: 7db1310a6bcb6ebf8c5450ad4c8738ea28df0c83370a2c40c9a2856477d07a57
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb-provider-gcp
+    sources:
+    - https://github.com/kubedb/provider-gcp
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubedb-provider-gcp/kubedb-provider-gcp-v2026.12.15.tgz
+    version: v2026.12.15
+  - apiVersion: v2
     appVersion: v0.30.0
     created: "2026-11-14T04:48:48.733194761Z"
     description: A Helm chart for KubeDB GCP Provider for Crossplane
@@ -52443,6 +52903,25 @@ entries:
     - https://charts.appscode.com/stable/kubedb-provider-gcp/kubedb-provider-gcp-v0.0.1.tgz
     version: v0.0.1
   kubedb-provisioner:
+  - annotations:
+      charts.openshift.io/name: kubedb-provisioner
+    apiVersion: v2
+    appVersion: v0.70.0
+    created: "2026-12-14T15:26:43.632745782Z"
+    description: KubeDB Provisioner by AppsCode - Community features for KubeDB
+    digest: 24a6f2eb86d9b1218e5ae2e032d0743edf8c88feef07e6a18e871e09f356532d
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb-provisioner
+    sources:
+    - https://github.com/kubedb
+    urls:
+    - https://charts.appscode.com/stable/kubedb-provisioner/kubedb-provisioner-v0.70.0.tgz
+    version: v0.70.0
   - annotations:
       charts.openshift.io/name: kubedb-provisioner
     apiVersion: v2
@@ -53631,6 +54110,26 @@ entries:
     - https://charts.appscode.com/stable/kubedb-provisioner/kubedb-provisioner-v0.25.0.tgz
     version: v0.25.0
   kubedb-schema-manager:
+  - annotations:
+      charts.openshift.io/name: kubedb-schema-manager
+    apiVersion: v2
+    appVersion: v0.46.0
+    created: "2026-12-14T15:26:43.633346282Z"
+    description: KubeDB Schema Manager by AppsCode
+    digest: c221b0a860af87cc2152f933e8a48cbf654e766a098c7ff00478a25bc547cef5
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb-schema-manager
+    sources:
+    - https://github.com/kubedb
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubedb-schema-manager/kubedb-schema-manager-v0.46.0.tgz
+    version: v0.46.0
   - annotations:
       charts.openshift.io/name: kubedb-schema-manager
     apiVersion: v2
@@ -56599,6 +57098,26 @@ entries:
   - annotations:
       charts.openshift.io/name: kubedb-ui-server
     apiVersion: v2
+    appVersion: v0.46.0
+    created: "2026-12-14T15:26:43.634463858Z"
+    description: A Helm chart for kubedb-ui-server by AppsCode
+    digest: 64a7d4c09ffe2422dd830ae3cc49abebc9b3ebde2358c017303607a6a0074194
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb-ui-server
+    sources:
+    - https://github.com/kubedb/kubedb-ui-server
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubedb-ui-server/kubedb-ui-server-v0.46.0.tgz
+    version: v0.46.0
+  - annotations:
+      charts.openshift.io/name: kubedb-ui-server
+    apiVersion: v2
     appVersion: v0.45.0
     created: "2026-11-14T04:48:48.735095246Z"
     description: A Helm chart for kubedb-ui-server by AppsCode
@@ -57855,6 +58374,25 @@ entries:
     - https://charts.appscode.com/stable/kubedb-ui-server/kubedb-ui-server-v0.1.0.tgz
     version: v0.1.0
   kubedb-webhook-server:
+  - annotations:
+      charts.openshift.io/name: kubedb-webhook-server
+    apiVersion: v2
+    appVersion: v0.46.0
+    created: "2026-12-14T15:26:43.635740099Z"
+    description: KubeDB Webhook Server by AppsCode
+    digest: 1a7a5225e2d2471f942d432f8b265d96f4125e985e345c88e61370c131e64ab4
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubedb-webhook-server
+    sources:
+    - https://github.com/kubedb
+    urls:
+    - https://charts.appscode.com/stable/kubedb-webhook-server/kubedb-webhook-server-v0.46.0.tgz
+    version: v0.46.0
   - annotations:
       charts.openshift.io/name: kubedb-webhook-server
     apiVersion: v2
@@ -81209,6 +81747,26 @@ entries:
   - annotations:
       charts.openshift.io/name: prepare-cluster
     apiVersion: v2
+    appVersion: v2026.12.15
+    created: "2026-12-14T15:26:43.636271456Z"
+    description: Prepare Kubernetes Cluster by AppsCode
+    digest: 11f28e8151451468b97d26f21eb5621526d472e3df0e8145a766b05f9747937f
+    home: https://kubedb.com
+    icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: prepare-cluster
+    sources:
+    - https://github.com/kmodules/installer
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/prepare-cluster/prepare-cluster-v2026.12.15.tgz
+    version: v2026.12.15
+  - annotations:
+      charts.openshift.io/name: prepare-cluster
+    apiVersion: v2
     appVersion: v2026.11.15
     created: "2026-11-14T04:48:48.737222751Z"
     description: Prepare Kubernetes Cluster by AppsCode
@@ -104301,4 +104859,4 @@ entries:
     urls:
     - https://charts.appscode.com/stable/zookeeper-alerts/zookeeper-alerts-v2024.2.14.tgz
     version: v2024.2.14
-generated: "2026-12-13T14:07:19.611736254Z"
+generated: "2026-12-14T15:26:43.438784022Z"
