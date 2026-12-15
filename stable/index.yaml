@@ -26451,7 +26451,7 @@ entries:
       charts.openshift.io/name: kubedb
     apiVersion: v2
     appVersion: v2026.12.15
-    created: "2026-12-14T15:26:43.46610338Z"
+    created: "2026-12-15T15:06:11.363971083Z"
     dependencies:
     - condition: petset.enabled
       name: petset
@@ -26518,7 +26518,7 @@ entries:
       repository: oci://ghcr.io/appscode-charts
       version: v2026.6.12
     description: KubeDB by AppsCode - Production ready databases on Kubernetes
-    digest: f2718e4bf8899b11969c2c1b4d820a4b944a016b2a049c3f2dfaf4cdb75c4f83
+    digest: 5ce9e8eddd5eeb1eac96f020232769ebc6a4fcc5a9548dffe0b24eb3fbe4dc9b
     home: https://kubedb.com
     icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
     kubeVersion: '>=1.26.0-0'
@@ -32066,7 +32066,7 @@ entries:
       charts.openshift.io/name: kubedb-autoscaler
     apiVersion: v2
     appVersion: v0.55.0
-    created: "2026-12-14T15:26:43.467584504Z"
+    created: "2026-12-15T15:06:11.365310921Z"
     dependencies:
     - condition: storage-metrics-server.enabled
       name: storage-metrics-server
@@ -33543,7 +33543,7 @@ entries:
       charts.openshift.io/name: kubedb-catalog
     apiVersion: v2
     appVersion: v2026.12.15
-    created: "2026-12-14T15:26:43.472944286Z"
+    created: "2026-12-15T15:06:11.368957457Z"
     description: KubeDB Catalog by AppsCode - Catalog for database versions
     digest: 9fb6c017db1f7ea3446e1f034d9af65c2b69afcd0b0924b10785aeb137729f46
     home: https://kubedb.com
@@ -36392,7 +36392,7 @@ entries:
       charts.openshift.io/name: kubedb-certified-crds
     apiVersion: v2
     appVersion: v2026.12.15
-    created: "2026-12-14T15:26:43.477885627Z"
+    created: "2026-12-15T15:06:11.374079046Z"
     description: Chart containing only CRDs from kubedb chart
     digest: 8a20623435b61d52b93444319cdccd8f9852316bd723f5af39dceb8e279f2ede
     home: https://kubedb.com
@@ -36925,7 +36925,7 @@ entries:
       charts.openshift.io/name: kubedb-courier
     apiVersion: v2
     appVersion: v0.10.0
-    created: "2026-12-14T15:26:43.480481653Z"
+    created: "2026-12-15T15:06:11.376137564Z"
     description: A Helm chart for Kubernetes
     digest: 9084f6c00b17bddd4aaf46a65df28966efd1eb12dd11a31e52a578aeb14675d3
     home: https://kubedb.com
@@ -37044,7 +37044,7 @@ entries:
   kubedb-courier-addon-manager:
   - apiVersion: v2
     appVersion: v0.10.0
-    created: "2026-12-14T15:26:43.481481655Z"
+    created: "2026-12-15T15:06:11.377319585Z"
     description: 'Hub-side KubeDB Courier addon manager. It installs the kubedb-courier
       manager Deployment, the hub RBAC it needs, and registers the courier Open Cluster
       Management addon so the per-cluster branch operator (kubedb-courier run) rolls
@@ -37151,7 +37151,7 @@ entries:
       charts.openshift.io/name: kubedb-crd-manager
     apiVersion: v2
     appVersion: v0.25.0
-    created: "2026-12-14T15:26:43.482022016Z"
+    created: "2026-12-15T15:06:11.378025629Z"
     description: KubeDB CRD Manager by AppsCode
     digest: fee2f7a4d61204ace6ddb801b5ab45f0dbf8e0f8d22bca48f459cf9aa7282815
     home: https://kubedb.com
@@ -37974,7 +37974,7 @@ entries:
       charts.openshift.io/name: kubedb-crds
     apiVersion: v2
     appVersion: v2026.12.15
-    created: "2026-12-14T15:26:43.574905865Z"
+    created: "2026-12-15T15:06:11.453119156Z"
     description: KubeDB Custom Resource Definitions
     digest: 83d417fb4caffe4a30df0996b12a22b5096902f6091f5b4a047bfc5c382efea6
     home: https://kubedb.com
@@ -39491,7 +39491,7 @@ entries:
       charts.openshift.io/name: kubedb-dashboard
     apiVersion: v2
     appVersion: v0.46.0
-    created: "2026-12-14T15:26:43.575624539Z"
+    created: "2026-12-15T15:06:11.453851276Z"
     description: KubeDB Dashboard by AppsCode
     digest: 1359a7f3d3418e7febafee2230f75281e134f3e8e0af8ac436775586e880c875
     home: https://kubedb.com
@@ -41139,7 +41139,7 @@ entries:
       charts.openshift.io/name: kubedb-gitops
     apiVersion: v2
     appVersion: v0.18.0
-    created: "2026-12-14T15:26:43.576559795Z"
+    created: "2026-12-15T15:06:11.454944851Z"
     description: KubeDB GitOps operator by AppsCode
     digest: 15de17ce8e25b7d49b97a3f0a45c927236c1fb002e0cde7735199781641ec49f
     home: https://kubedb.com
@@ -41653,7 +41653,7 @@ entries:
       charts.openshift.io/name: kubedb-grafana-dashboards
     apiVersion: v2
     appVersion: v2026.12.15
-    created: "2026-12-14T15:26:43.585808068Z"
+    created: "2026-12-15T15:06:11.469460545Z"
     description: A Helm chart for kubedb-grafana-dashboards by AppsCode
     digest: a0725b6d597c26ebe7b93600597ee68d2ca9cab126839f2c7485f2034eb86cd7
     home: https://kubedb.com
@@ -42949,7 +42949,7 @@ entries:
       charts.openshift.io/name: kubedb-kubestash-catalog
     apiVersion: v2
     appVersion: v2026.12.15
-    created: "2026-12-14T15:26:43.587410923Z"
+    created: "2026-12-15T15:06:11.470755826Z"
     description: KubeStash Catalog by AppsCode - Catalog of KubeStash Addons
     digest: 4a6e01a2a8dc862d0603a2f6d7b6058a78743e3081c63ebbe4ac711276f77480
     home: https://kubedb.com
@@ -43888,7 +43888,7 @@ entries:
       charts.openshift.io/name: kubedb-metrics
     apiVersion: v2
     appVersion: v2026.12.15
-    created: "2026-12-14T15:26:43.588429382Z"
+    created: "2026-12-15T15:06:11.471581997Z"
     description: KubeDB State Metrics
     digest: f245f5d6f39d5bfd9bf784be13f85e77e6810371b5b9f25d11899643e6bc38a1
     home: https://kubedb.com
@@ -46406,7 +46406,7 @@ entries:
       charts.openshift.io/name: kubedb-ops-manager
     apiVersion: v2
     appVersion: v0.57.0
-    created: "2026-12-14T15:26:43.58944045Z"
+    created: "2026-12-15T15:06:11.472463727Z"
     description: KubeDB Ops Manager by AppsCode - Enterprise features for KubeDB
     digest: fc1e4136065fa2226e78ca9acb24ffc5e8b258eb708b08573523ddd970646a82
     home: https://kubedb.com
@@ -47597,7 +47597,7 @@ entries:
       charts.openshift.io/name: kubedb-opscenter
     apiVersion: v2
     appVersion: v2026.12.15
-    created: "2026-12-14T15:26:43.618124339Z"
+    created: "2026-12-15T15:06:11.494052478Z"
     dependencies:
     - condition: kubedb-metrics.enabled
       name: kubedb-metrics
@@ -47620,7 +47620,7 @@ entries:
       repository: oci://ghcr.io/appscode-charts
       version: v2026.6.12
     description: KubeDB Opscenter by AppsCode
-    digest: 27ceb2d5b3a1a6b46eba33fb608f5d7ef0949d484ec9e19aa04ffdc9471ad267
+    digest: 7c0df5b100bad5c034c2796834936c9d4affad9e4ee076386ebabcc56d1173a5
     home: https://kubedb.com
     icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
     kubeVersion: '>=1.26.0-0'
@@ -50078,7 +50078,7 @@ entries:
   kubedb-perses-dashboards:
   - apiVersion: v2
     appVersion: v2026.12.15
-    created: "2026-12-14T15:26:43.627366683Z"
+    created: "2026-12-15T15:06:11.499650068Z"
     description: A Helm chart for kubedb-perses-dashboards by AppsCode
     digest: 2437baca8588439cfd32c05d9d269c692874a52e5bdec475ea4853df82dc77b5
     home: https://kubedb.com
@@ -50368,7 +50368,7 @@ entries:
   kubedb-provider-aws:
   - apiVersion: v2
     appVersion: v0.31.0
-    created: "2026-12-14T15:26:43.628786456Z"
+    created: "2026-12-15T15:06:11.501838459Z"
     description: A Helm chart for KubeDB AWS Provider for Crossplane
     digest: 3666c1bd627bee3d1d10d13a707a8c738fcb7cc7144ba77ac40e0feb6eef99c1
     home: https://kubedb.com
@@ -51236,7 +51236,7 @@ entries:
   kubedb-provider-azure:
   - apiVersion: v2
     appVersion: v0.31.0
-    created: "2026-12-14T15:26:43.631019194Z"
+    created: "2026-12-15T15:06:11.503561921Z"
     description: A Helm chart for KubeDB Azure Provider for Crossplane
     digest: 872291d985464c53c2bb1c7219f881895fb75a833bd807ef566e622528a4872f
     home: https://kubedb.com
@@ -52104,7 +52104,7 @@ entries:
   kubedb-provider-gcp:
   - apiVersion: v2
     appVersion: v0.31.0
-    created: "2026-12-14T15:26:43.631779441Z"
+    created: "2026-12-15T15:06:11.504966346Z"
     description: A Helm chart for KubeDB GCP Provider for Crossplane
     digest: 7db1310a6bcb6ebf8c5450ad4c8738ea28df0c83370a2c40c9a2856477d07a57
     home: https://kubedb.com
@@ -52974,7 +52974,7 @@ entries:
       charts.openshift.io/name: kubedb-provisioner
     apiVersion: v2
     appVersion: v0.70.0
-    created: "2026-12-14T15:26:43.632745782Z"
+    created: "2026-12-15T15:06:11.50587911Z"
     description: KubeDB Provisioner by AppsCode - Community features for KubeDB
     digest: 24a6f2eb86d9b1218e5ae2e032d0743edf8c88feef07e6a18e871e09f356532d
     home: https://kubedb.com
@@ -54181,7 +54181,7 @@ entries:
       charts.openshift.io/name: kubedb-schema-manager
     apiVersion: v2
     appVersion: v0.46.0
-    created: "2026-12-14T15:26:43.633346282Z"
+    created: "2026-12-15T15:06:11.506455299Z"
     description: KubeDB Schema Manager by AppsCode
     digest: c221b0a860af87cc2152f933e8a48cbf654e766a098c7ff00478a25bc547cef5
     home: https://kubedb.com
@@ -57166,7 +57166,7 @@ entries:
       charts.openshift.io/name: kubedb-ui-server
     apiVersion: v2
     appVersion: v0.46.0
-    created: "2026-12-14T15:26:43.634463858Z"
+    created: "2026-12-15T15:06:11.506975388Z"
     description: A Helm chart for kubedb-ui-server by AppsCode
     digest: 64a7d4c09ffe2422dd830ae3cc49abebc9b3ebde2358c017303607a6a0074194
     home: https://kubedb.com
@@ -58445,7 +58445,7 @@ entries:
       charts.openshift.io/name: kubedb-webhook-server
     apiVersion: v2
     appVersion: v0.46.0
-    created: "2026-12-14T15:26:43.635740099Z"
+    created: "2026-12-15T15:06:11.507945447Z"
     description: KubeDB Webhook Server by AppsCode
     digest: 1a7a5225e2d2471f942d432f8b265d96f4125e985e345c88e61370c131e64ab4
     home: https://kubedb.com
@@ -81962,7 +81962,7 @@ entries:
       charts.openshift.io/name: prepare-cluster
     apiVersion: v2
     appVersion: v2026.12.15
-    created: "2026-12-14T15:26:43.636271456Z"
+    created: "2026-12-15T15:06:11.509042249Z"
     description: Prepare Kubernetes Cluster by AppsCode
     digest: 11f28e8151451468b97d26f21eb5621526d472e3df0e8145a766b05f9747937f
     home: https://kubedb.com
@@ -105163,4 +105163,4 @@ entries:
     urls:
     - https://charts.appscode.com/stable/zookeeper-alerts/zookeeper-alerts-v2024.2.14.tgz
     version: v2024.2.14
-generated: "2026-12-15T11:35:29.289025538Z"
+generated: "2026-12-15T15:06:11.339630263Z"
