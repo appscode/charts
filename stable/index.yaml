@@ -49,7 +49,7 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v2026.11.15
-    created: "2026-11-10T21:35:37.316319556Z"
+    created: "2026-12-15T11:35:29.292395946Z"
     dependencies:
     - condition: billing.enabled
       name: billing
@@ -63,6 +63,10 @@ entries:
       name: deploy-ui
       repository: file://../deploy-ui
       version: v2026.11.15
+    - condition: learn-ui.enabled
+      name: learn-ui
+      repository: file://../learn-ui
+      version: v2026.11.15
     - condition: marketplace-api.enabled
       name: marketplace-api
       repository: file://../marketplace-api
@@ -75,12 +79,16 @@ entries:
       name: platform-links
       repository: file://../platform-links
       version: v2026.11.15
+    - condition: selfhost-api.enabled
+      name: selfhost-api
+      repository: file://../selfhost-api
+      version: v2026.11.15
     - condition: website.enabled
       name: website
       repository: file://../website
       version: v2026.11.15
     description: A Helm chart for ACE Hosted Service
-    digest: 545baffe1263b16e91a7357ee6c16fc06d12bac8eb15697fc2aeb9ff13c1b9a9
+    digest: 12a299b953912e69b3d073ad67f45d274e4b9eac7055ff8a12f36a212b5cf081
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -1455,9 +1463,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v2026.11.15
-    created: "2026-11-10T21:35:37.316776513Z"
+    created: "2026-12-15T11:35:29.292879122Z"
     description: A Helm chart for Kubernetes
-    digest: 0e6dcefa0173072fdc68f8b77718dd39d4f68eb74433b2017c8049e87252c255
+    digest: e0758742772dae26a458c8425112ae823345f5bf049834412600370acd6c7448
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -2422,7 +2430,7 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v2026.11.15
-    created: "2026-11-10T21:35:37.372753873Z"
+    created: "2026-12-15T11:35:29.344663739Z"
     dependencies:
     - condition: platform-ui.enabled
       name: platform-ui
@@ -2435,6 +2443,26 @@ entries:
     - condition: kubedb-ui.enabled
       name: kubedb-ui
       repository: file://../kubedb-ui
+      version: v2026.11.15
+    - condition: patch-console-api.enabled
+      name: patch-console-api
+      repository: file://../patch-console-api
+      version: v2026.11.15
+    - condition: patch-console-ui.enabled
+      name: patch-console-ui
+      repository: file://../patch-console-ui
+      version: v2026.11.15
+    - condition: trust-console-api.enabled
+      name: trust-console-api
+      repository: file://../trust-console-api
+      version: v2026.11.15
+    - condition: trust-console-ui.enabled
+      name: trust-console-ui
+      repository: file://../trust-console-ui
+      version: v2026.11.15
+    - condition: casdoor.enabled
+      name: casdoor
+      repository: file://../casdoor
       version: v2026.11.15
     - condition: platform-api.enabled
       name: platform-api
@@ -2493,7 +2521,7 @@ entries:
       repository: oci://ghcr.io/appscode-charts
       version: v2026.7.14
     description: A Helm chart for AppsCode Container Engine
-    digest: bf185dbc28d0aba98a7b87be8242decc07285f8fb321de93ec3ed55e572f148b
+    digest: 41890e4a9554484b932925f49698cb8880612980430600fe599957c85941c46e
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -6950,14 +6978,14 @@ entries:
       charts.openshift.io/name: ace-installer
     apiVersion: v2
     appVersion: v2026.11.15
-    created: "2026-11-10T21:35:37.374380762Z"
+    created: "2026-12-15T11:35:29.346429154Z"
     dependencies:
     - condition: regcache.enabled
       name: regcache
       repository: file://../regcache
       version: v2026.11.15
     description: ACE Installer
-    digest: ea051b55a6010311afc093581a6936793bd6f34418f0a2cc48945e1be123ebb4
+    digest: dd217db222c9ebd1eeff32548d6e6fd3e0bda27986ccbdcc459ee28512866783
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/kubeops/icons/android-icon-192x192.png
     kubeVersion: '>=1.28.0-0'
@@ -8868,9 +8896,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v0.2.0
-    created: "2026-11-10T21:35:37.37484476Z"
+    created: "2026-12-15T11:35:29.346889516Z"
     description: A Helm chart for Rancher aware proxy of ACE api
-    digest: 1ae01cded9f6bec5d35b073535e40339b56f604fdb638af9e5b50a4f361ac3a9
+    digest: d39f2becb5568cda4c9f2bdf700601e31be02772e034fdad0f80922bb909fd83
     home: https://github.com/kubedb/acerproxy
     icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
     maintainers:
@@ -9260,9 +9288,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v0.0.4
-    created: "2026-11-10T21:35:37.375279234Z"
+    created: "2026-12-15T11:35:29.347373045Z"
     description: A Helm chart for OpenShift
-    digest: 7470dcae18216f267cd05b630fcb98d0ea268f89bb91b570cf64dc67ab1a876c
+    digest: 42bd34f95c279436e8acf74cbeccf2e26260ee219453f71712e8e651e06d3584
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -9822,9 +9850,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v0.0.1
-    created: "2026-11-10T21:35:37.375601048Z"
+    created: "2026-12-15T11:35:29.347701093Z"
     description: A Helm chart for AppsCode third-party CRD Manager
-    digest: 242179a7f1e352ca5eb76f80a6d8f584b061065009793d8f6a5fc9b6868ab5d8
+    digest: 952902bf6005de999dc555aaa1122d91e0dbddc86c0f9a955afe5ad46e00d92b
     home: https://github.com/appscode-cloud/crd-manager
     icon: https://cdn.appscode.com/images/products/searchlight/icons/android-icon-192x192.png
     maintainers:
@@ -9876,14 +9904,14 @@ entries:
       charts.openshift.io/name: akp-installer
     apiVersion: v2
     appVersion: v2026.11.15
-    created: "2026-11-10T21:35:37.377073495Z"
+    created: "2026-12-15T11:35:29.349418842Z"
     dependencies:
     - condition: regcache.enabled
       name: regcache
       repository: file://../regcache
       version: v2026.11.15
     description: AKP Installer
-    digest: f1f29268a089a3d1bfe5738cdd38b8610139c37a13af666030ae8e25c1f0c646
+    digest: 96e7363261008730aa19a4f9e707d00b8b5d765ae14210881e187ae7837e86d7
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/kubeops/icons/android-icon-192x192.png
     kubeVersion: '>=1.28.0-0'
@@ -9953,9 +9981,9 @@ entries:
       charts.openshift.io/name: akp-installer-certified-crds
     apiVersion: v2
     appVersion: v2026.11.15
-    created: "2026-11-10T21:35:37.377900149Z"
+    created: "2026-12-15T11:35:29.350285441Z"
     description: Chart containing only CRDs from akp-installer chart
-    digest: 610a5939a98e2a7d479614645aa624dc340198e7b901d9019f2e4219f52a74e5
+    digest: e438d257c733609e9948a8e7efee7fdbe358f025c9e388fbbfdbb59b02943e03
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/kubeops/icons/android-icon-192x192.png
     kubeVersion: '>=1.28.0-0'
@@ -9987,6 +10015,26 @@ entries:
     urls:
     - https://charts.appscode.com/stable/akp-installer-certified-crds/akp-installer-certified-crds-2026.10.30.tgz
     version: 2026.10.30
+  akp-prereqs:
+  - apiVersion: v2
+    appVersion: v2026.11.15
+    created: "2026-12-15T11:35:29.350710272Z"
+    description: What the ace chart does not make for AKP v2 (ProductLine AKP, v2_only)
+      on a cluster without KubeDB, cert-manager or lib-selfhost - Postgres 18, Casdoor,
+      the NATS operator-mode identities and a self-signed gateway certificate
+    digest: 766bd32bc54bb227148f2c68aeee060be786b06b192bb146759d72d7cd3df096
+    home: https://github.com/appscode-cloud
+    icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: akp-prereqs
+    sources:
+    - https://github.com/appscode-cloud
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/akp-prereqs/akp-prereqs-v2026.11.15.tgz
+    version: v2026.11.15
   appcatalog:
   - apiVersion: v2
     appVersion: v0.0.1
@@ -10395,9 +10443,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v2026.11.15
-    created: "2026-11-10T21:35:37.378363025Z"
+    created: "2026-12-15T11:35:29.351291216Z"
     description: A Helm chart for Kubernetes
-    digest: 48d1353bd14d313f98c189aa9014cbfbc5841d1c0fd0baff72b682b3dd2356a2
+    digest: cf3df00aada5cc04a70f5eb794a39e2e41647a38b58dcf0a02ea7641994682ea
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -11296,10 +11344,10 @@ entries:
     - https://charts.appscode.com/stable/billing-ui/billing-ui-v2026.11.30.tgz
     version: v2026.11.30
   - apiVersion: v2
-    appVersion: 3.0.0
-    created: "2026-11-10T21:35:37.378670919Z"
+    appVersion: 3.1.0
+    created: "2026-12-15T11:35:29.351611422Z"
     description: A Helm chart for Kubernetes
-    digest: b9573728cdb84ee9add60c3e8fbd3a6c99969edc67d3148cc7cc1ea4fa7d1ea6
+    digest: 1059e46c4b67619bb88bad5cfdbc093fbb1e60fee8160a016ad4afc53d83c4ea
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -12501,6 +12549,25 @@ entries:
     urls:
     - https://charts.appscode.com/stable/capi-ui-presets/capi-ui-presets-v2023.03.23.tgz
     version: v2023.03.23
+  casdoor:
+  - apiVersion: v2
+    appVersion: v4.29.0-fe518dca
+    created: "2026-12-15T11:35:29.352035811Z"
+    description: Casdoor, the identity provider behind AKP, the Trust Console and
+      the patch console
+    digest: 34fcc3936f6afb3bb8046fc762d13c877b8d3c3e7266e3a5c60359262e4bab7f
+    home: https://github.com/appscode-cloud
+    icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: casdoor
+    sources:
+    - https://github.com/appscode-cloud
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/casdoor/casdoor-v2026.11.15.tgz
+    version: v2026.11.15
   cassandra-alerts:
   - apiVersion: v2
     appVersion: v0.7.0
@@ -12658,9 +12725,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v0.15.0
-    created: "2026-11-10T21:35:37.381108478Z"
+    created: "2026-12-15T11:35:29.354549681Z"
     description: A Helm chart for AppsCode SaaS Calalog
-    digest: 6ed91196d3220237b1a786cec62e19d918a2209f39d8ed30eae4c32eb11eb86f
+    digest: 912b420fd33593e01db4d18d41a183d86599527373d48cdfb8eee5902724e02b
     home: https://github.com/appscode-cloud/catalog-manager
     icon: https://cdn.appscode.com/images/products/searchlight/icons/android-icon-192x192.png
     maintainers:
@@ -13629,10 +13696,10 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v0.0.2
-    created: "2026-11-10T21:35:37.381460868Z"
+    created: "2026-12-15T11:35:29.354920073Z"
     description: A webhook to use AppsCode DNS Proxy for Cloudfare as a DNS issuer
       for cert-manager
-    digest: a2b73c959f10a6940013a0c8d003780a7e84b37b5753c2ebfb6d249b007bfb40
+    digest: 12c5e5fc439180e32325d54aef0038c7a5215fe79fffc104a4c6e22cdd626ac5
     home: https://github.com/appscode-cloud/cert-manager-webhook-ace
     keywords:
     - cert-manager
@@ -15143,9 +15210,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v0.2.0
-    created: "2026-11-10T21:35:37.38174807Z"
+    created: "2026-12-15T11:35:29.355210211Z"
     description: A Helm chart for Kubernetes
-    digest: 12310c215a36e204e7268188e3b3927af352b081184619f96cc922c1d6b6424b
+    digest: dc3fe2f5714f397ed965ff90aaff912146f7c71e3210703323fcab7d0f55f284
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -16285,9 +16352,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v0.0.12
-    created: "2026-11-10T21:35:37.382235794Z"
+    created: "2026-12-15T11:35:29.355622957Z"
     description: A Helm chart for Kubernetes
-    digest: 93f7ca3776c5abf82e2d202a12fabe39a958f2a125b69c49ab687b09f928835d
+    digest: 2151876f14c04845964a07b63ce2ebaab92315029db62f58068045d8d3dc7224
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -17290,10 +17357,10 @@ entries:
     - https://charts.appscode.com/stable/cluster-ui/cluster-ui-v2026.11.30.tgz
     version: v2026.11.30
   - apiVersion: v2
-    appVersion: 3.0.0
-    created: "2026-11-10T21:35:37.382532881Z"
+    appVersion: 3.1.0
+    created: "2026-12-15T11:35:29.355885402Z"
     description: A Helm chart for Kubernetes
-    digest: 83b5845e0182cefc00d7525f51210cc9972494535e202f1f3e0aa6e7e411f5fb
+    digest: 8a99ae868d66182f7720bf5188efb01582e755c1fe95beb8e1c40d8f5fd625f0
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -18833,9 +18900,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: 0.3.6
-    created: "2026-11-10T21:35:37.382850419Z"
+    created: "2026-12-15T11:35:29.356155143Z"
     description: A Helm chart for Kubernetes
-    digest: 96ae823f00b49e380e4cce872c0cda1d2d8d8fe4faa6fd188b073d439ebf7c9f
+    digest: 8e60a1402963cf8e4974dd8e29cf08bfda1c445a188ef7838160e81af43bd2d9
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -19531,9 +19598,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v0.0.5
-    created: "2026-11-10T21:35:37.383314908Z"
+    created: "2026-12-15T11:35:29.356571748Z"
     description: A Helm chart for Kubernetes
-    digest: fc08cf7789ab890aa925a276b80ff4eb5a4dabc86fb3cc2ae4319253c617921d
+    digest: 94db7e8fa770fa6feaab7aec701097b27696ff3d4fa2ab7dd8dc287cf1af05b7
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -21547,7 +21614,7 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v0.0.20
-    created: "2026-11-10T21:35:37.383664054Z"
+    created: "2026-12-15T11:35:29.356894132Z"
     description: A Helm chart for Kubernetes
     digest: 1ff2c8a78567a65bc026da910ade77e11571882a0575618283349f37b4b9cea9
     home: https://github.com/appscode-cloud
@@ -22025,9 +22092,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v2025.2.3
-    created: "2026-11-10T21:35:37.384109955Z"
+    created: "2026-12-15T11:35:29.357697456Z"
     description: A Helm chart for Kubernetes
-    digest: 921281ec34d08978504373ab4e9681ac5677996470f7a53cc21396c2f936d107
+    digest: ed981de7285a20ac81b8167f080cc55e1763712534f135cc186d2af025ff460f
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -23623,10 +23690,10 @@ entries:
     - https://charts.appscode.com/stable/inbox-ui/inbox-ui-v2026.11.30.tgz
     version: v2026.11.30
   - apiVersion: v2
-    appVersion: 0.0.5
-    created: "2026-11-10T21:35:37.384467042Z"
+    appVersion: 0.1.0
+    created: "2026-12-15T11:35:29.358271121Z"
     description: A Helm chart for Kubernetes
-    digest: 764a87f8a037211325fd7ab837e4291bd1e1f3d91eca6fb1b76654f099ed515e
+    digest: ae8362cf099b885930f6f809447c08667fdff965ce8336ad71bfa43f0f47a14e
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -55462,10 +55529,10 @@ entries:
     - https://charts.appscode.com/stable/kubedb-ui/kubedb-ui-v2026.11.30.tgz
     version: v2026.11.30
   - apiVersion: v2
-    appVersion: 3.0.0
-    created: "2026-11-10T21:35:37.384807214Z"
+    appVersion: 3.1.0
+    created: "2026-12-15T11:35:29.358557764Z"
     description: A Helm chart for Kubernetes
-    digest: d0e398a36595f7ee4a21c097ac4365f956966f21ae40f6d25a8403c90902c68f
+    digest: a379017ed198ca338c21ad9c0bd40d937cd080a12b597111deb3bcfcc7bb607f
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -56365,9 +56432,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v2026.11.15
-    created: "2026-11-10T21:35:37.385996604Z"
+    created: "2026-12-15T11:35:29.359504285Z"
     description: KubeDB UI Presets
-    digest: 0847a59986ba860cd194d9140fb6f78414ad1912bbcfefd00ca9d1d16e22408f
+    digest: c38ccfb31e8be691acd9ff0e88d8bb20bbe82f94c05481e29e9574f6ba317792
     home: https://github.com/bytebuilders
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -59702,6 +59769,42 @@ entries:
     urls:
     - https://charts.appscode.com/stable/kubepack-operator/kubepack-operator-v0.1.0.tgz
     version: v0.1.0
+  kubepatch:
+  - apiVersion: v2
+    appVersion: v2026.11.15
+    created: "2026-12-15T11:35:29.362766867Z"
+    dependencies:
+    - condition: patch-console-api.enabled
+      name: patch-console-api
+      repository: file://../patch-console-api
+      version: v2026.11.15
+    - condition: patch-console-ui.enabled
+      name: patch-console-ui
+      repository: file://../patch-console-ui
+      version: v2026.11.15
+    - condition: platform-ui.enabled
+      name: platform-ui
+      repository: file://../platform-ui
+      version: v2026.11.15
+    - condition: cluster-ui.enabled
+      name: cluster-ui
+      repository: file://../cluster-ui
+      version: v2026.11.15
+    description: Kubepatch, the patch console and AKP v2 (identity mode v2_only) with
+      Casdoor, behind one host
+    digest: 4ad7539c653a1f3577162feafd53251f6e42cbedaabd8065c5aa20f6840a75c1
+    home: https://github.com/appscode-cloud
+    icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubepatch
+    sources:
+    - https://github.com/appscode-cloud
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubepatch/kubepatch-v2026.11.15.tgz
+    version: v2026.11.15
   kubestash:
   - annotations:
       charts.openshift.io/name: kubestash
@@ -70071,12 +70174,30 @@ entries:
     urls:
     - https://charts.appscode.com/stable/kubevirt-tenant-csi-driver/kubevirt-tenant-csi-driver-v0.1.0.tgz
     version: v0.1.0
+  learn-ui:
+  - apiVersion: v2
+    appVersion: 0.1.0
+    created: "2026-12-15T11:35:29.363069628Z"
+    description: A Helm chart for Kubernetes
+    digest: ffcb6d2e2098fe3a8f8dc6969cd5d6ff10686291ad023b6e3a6e71bf12a08abd
+    home: https://github.com/appscode-cloud
+    icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: learn-ui
+    sources:
+    - https://github.com/appscode-cloud
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/learn-ui/learn-ui-v2026.11.15.tgz
+    version: v2026.11.15
   license-proxyserver:
   - apiVersion: v1
     appVersion: v0.1.2
-    created: "2026-11-10T21:35:37.386608706Z"
+    created: "2026-12-15T11:35:29.363502405Z"
     description: Kubernetes license-proxyserver by AppsCode
-    digest: ebfab2a725a09a336c949c64e6edcd6e8fc663909b325127b272f569299f08ec
+    digest: a10ea2f8ab6070d248f134fa718581d274c319ee3a7e925d882fb2fefbe7d567
     home: https://github.com/appscode-cloud/license-proxyserver
     icon: https://cdn.appscode.com/images/products/searchlight/icons/android-icon-192x192.png
     maintainers:
@@ -70540,9 +70661,9 @@ entries:
   license-proxyserver-manager:
   - apiVersion: v1
     appVersion: v0.1.2
-    created: "2026-11-10T21:35:37.387483022Z"
+    created: "2026-12-15T11:35:29.364101844Z"
     description: AppsCode License Proxy Server OCM Addon Manager
-    digest: b09153a0c399bf6b043019d022b810eebe736ec83d2156624d4c40c97811ff99
+    digest: a20ee0173eec7a05a99d62f49f2e7ab4710c352c5669d4edddfbdbe11d047c35
     home: https://github.com/appscode-cloud/license-proxyserver
     icon: https://cdn.appscode.com/images/products/searchlight/icons/android-icon-192x192.png
     maintainers:
@@ -71213,9 +71334,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v2026.11.15
-    created: "2026-11-10T21:35:37.388020581Z"
+    created: "2026-12-15T11:35:29.36444771Z"
     description: A Helm chart for Kubernetes
-    digest: 88e43e7e2e940898ebdbf18179ab879e6aab8605b3247c33576c803eb20e20df
+    digest: d3f218b010e87190b5e4fb3be05d2a3ef871924de948f7b82304ce03c4890597
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -71741,9 +71862,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: 0.3.1
-    created: "2026-11-10T21:35:37.388407022Z"
+    created: "2026-12-15T11:35:29.364697092Z"
     description: A Helm chart for Kubernetes
-    digest: 2c445e953083a3c853575a81c67f30fbd2cc24e98186d9d9886d7fad90ca18f5
+    digest: 38b14d3c84352939dd6df523ae3e9c5bbc9c6b3b139389d46d648fbd9c158464
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -74134,7 +74255,7 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v0.0.76
-    created: "2026-11-10T21:35:37.388867545Z"
+    created: "2026-12-15T11:35:29.365050609Z"
     description: A Helm chart for Kubernetes
     digest: 2ab89a89c6a1500e4c0704588e014b563f0c5f220b7e4a3492060618f947fb4c
     home: https://github.com/appscode-cloud
@@ -75219,9 +75340,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v0.40.0
-    created: "2026-11-10T21:35:37.390892593Z"
+    created: "2026-12-15T11:35:29.36688076Z"
     description: ACE Opscenter Configuration
-    digest: a05d0dffda64a959f584854cdff663a14399f1f2c0a571f8656ea0ee5e765116
+    digest: df1cb5719c908890fb29c688dbfa318d4f0960e4ff6c4a560d73024ec9037488
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/kubeops/icons/android-icon-192x192.png
     maintainers:
@@ -76209,9 +76330,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v0.6.0
-    created: "2026-11-10T21:35:37.391469502Z"
+    created: "2026-12-15T11:35:29.367813278Z"
     description: A Helm chart for Kubernetes
-    digest: 18160e83541cb39d5744a724e309cfb83c631ca4c08175d0f39559cd5efce0d3
+    digest: a76b5e5c9b2fd6734898dfe7b4fe72f9ec2182442c59c8d3ecf655b03c74c4df
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -77091,6 +77212,42 @@ entries:
     urls:
     - https://charts.appscode.com/stable/panopticon/panopticon-v2021.08.22.tgz
     version: v2021.08.22
+  patch-console-api:
+  - apiVersion: v2
+    appVersion: v2026.11.15
+    created: "2026-12-15T11:35:29.368245524Z"
+    description: 'Patch console hub: the API and the event ingest of the patch console'
+    digest: 7c95d0738d4a1afc22ddcbedb67d429f26fd7682b974fb69c8adcea3b27b3306
+    home: https://github.com/appscode-cloud
+    icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: patch-console-api
+    sources:
+    - https://github.com/appscode-cloud
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/patch-console-api/patch-console-api-v2026.11.15.tgz
+    version: v2026.11.15
+  patch-console-ui:
+  - apiVersion: v2
+    appVersion: v2026.11.15
+    created: "2026-12-15T11:35:29.368526232Z"
+    description: Patch console UI
+    digest: 8b272a5ae716d01fbf16519d2b5175d8ff366fb8bb16f1580d38ab4d7616f8a1
+    home: https://github.com/appscode-cloud
+    icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: patch-console-ui
+    sources:
+    - https://github.com/appscode-cloud
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/patch-console-ui/patch-console-ui-v2026.11.15.tgz
+    version: v2026.11.15
   perconaxtradb-alerts:
   - apiVersion: v2
     appVersion: v0.7.0
@@ -78137,9 +78294,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v2026.11.15
-    created: "2026-11-10T21:35:37.392674605Z"
+    created: "2026-12-15T11:35:29.369176889Z"
     description: A Helm chart for Kubernetes
-    digest: 9d5d7998cfcf155db1d5a5803c72631ddd6e56fc8572af6f85bcf1509d562f5f
+    digest: 8a4b81cde69feb954e4dd0490607f230d7fa1f8209511a2c6d7108ffb4ca5aa9
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -79056,9 +79213,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v2026.11.15
-    created: "2026-11-10T21:35:37.393658466Z"
+    created: "2026-12-15T11:35:29.369722197Z"
     description: A Helm chart for Platform Grafana dashboards by ByteBuilders
-    digest: 20955c8e6fc153f6bc0b964bfc11975b6cd59fb0fff12fe7922a09aa8b273587
+    digest: 26fcbcf0d79b39e402092f72bddccf47e2b2b316e3a517f7d7dceaa4ca081c18
     home: https://github.com/bytebuilders
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -79363,9 +79520,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v0.0.2
-    created: "2026-11-10T21:35:37.394107672Z"
+    created: "2026-12-15T11:35:29.370092249Z"
     description: A Helm chart for Kubernetes
-    digest: dcd4d77aa72b24c9a227d9488b042c0507584efff303b1a445ad63a44fb1edc6
+    digest: bf7bc9f7bedba5dc43c4e8f697a41476d4e1fb38724073207922cd39b16ec097
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -80261,7 +80418,7 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v2025.10.31
-    created: "2026-11-10T21:35:37.395505856Z"
+    created: "2026-12-15T11:35:29.3723519Z"
     dependencies:
     - condition: platform-grafana-dashboards.enabled
       name: platform-grafana-dashboards
@@ -80276,7 +80433,7 @@ entries:
       repository: oci://ghcr.io/appscode-charts
       version: v2026.2.24
     description: Platform Opscenter by AppsCode
-    digest: 679981cb6d3ee4c38755f626bc0cd5b13ad353f5727ee662e0c1cf42d6405292
+    digest: 4a486d157dcac9c81e7dada4e2fe939b2a8b2eb1bd6e8ca594c575fa86769449
     home: https://byte.builders
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -80728,10 +80885,10 @@ entries:
     - https://charts.appscode.com/stable/platform-ui/platform-ui-v2026.11.30.tgz
     version: v2026.11.30
   - apiVersion: v2
-    appVersion: 3.0.0
-    created: "2026-11-10T21:35:37.395850926Z"
+    appVersion: 3.1.0
+    created: "2026-12-15T11:35:29.372667785Z"
     description: A Helm chart for Kubernetes
-    digest: 32ccad79cb73c58191c2a9f0bb8a5f25728d568da80ca2d0f981cc0be2888843
+    digest: 33880c1a80c24984591b22d7843db24b0d95be7cf75af7f4b1957d5c56f38018
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -83528,10 +83685,10 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v2026.6.19
-    created: "2026-11-10T21:35:37.396498019Z"
+    created: "2026-12-15T11:35:29.373019558Z"
     description: In-cluster pull-through Docker registry cache (CNCF Distribution
       / registry:3)
-    digest: c45ecf7f44af52bb13e1a07c311e4325f8e3b5d6c8067569e786368aaee5764a
+    digest: 78fb65d0712e7a9dc9ec288abb4192ba7f94c8034c5b96bea963e4d7af1b95e2
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -83654,9 +83811,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-10T21:35:37.397158103Z"
+    created: "2026-12-15T11:35:29.373365984Z"
     description: A Helm chart for RustFS Demo Deployment
-    digest: 679a55bbed92a8348a6fdd0825bbaa260e1fac3f5dd9ce247f534215dd6485a6
+    digest: ce5ea7cd7b5f41f2f127ec726d42b326189061944f3ffca8438aea85acc96d7e
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -83723,9 +83880,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v0.0.1
-    created: "2026-11-10T21:35:37.397575261Z"
+    created: "2026-12-15T11:35:29.373725859Z"
     description: A Helm chart for S3Proxy Deployment
-    digest: 395e65d75a21a3c03a45111272440eb8f661f2fa5ee3771af8ca2dd2e19bbe99
+    digest: 796983a10a2afcb196fd60bb829f536c0dcf9138d6c7ba8a67b4edff069a4b1e
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -85044,6 +85201,24 @@ entries:
     urls:
     - https://charts.appscode.com/stable/secrets-store-reader/secrets-store-reader-v2022.06.16.tgz
     version: v2022.06.16
+  selfhost-api:
+  - apiVersion: v2
+    appVersion: v2026.11.15
+    created: "2026-12-15T11:35:29.374058151Z"
+    description: ACE selfhost installer API server
+    digest: ea156158660de18dea4882404e089605f6304b99482ebad3015adc25cfd79a4b
+    home: https://github.com/appscode-cloud
+    icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: selfhost-api
+    sources:
+    - https://github.com/appscode-cloud
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/selfhost-api/selfhost-api-v2026.11.15.tgz
+    version: v2026.11.15
   service-backend:
   - apiVersion: v2
     appVersion: v0.0.2
@@ -85064,9 +85239,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v0.0.2
-    created: "2026-11-10T21:35:37.398085809Z"
+    created: "2026-12-15T11:35:29.374492443Z"
     description: A Helm chart for Kubernetes
-    digest: e0765474476bd86ca4f752e8fb26641ac94aa99de35ae730811cd03c904067bd
+    digest: b2d25d0f17a063f44150fbcabd3d8db2f11d2ac2a9c12f4b8b25c59cc11e0f3c
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -85781,14 +85956,14 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v2026.11.15
-    created: "2026-11-10T21:35:37.402177938Z"
+    created: "2026-12-15T11:35:29.378185403Z"
     dependencies:
     - alias: gateway
       name: voyager-gateway
       repository: oci://ghcr.io/appscode-charts
       version: v2026.10.10
     description: ACE Service Gateway
-    digest: b21e8cd178e90c67ed6ed98ccfc9eca824e45bf24e68c7d1aaa9fe20c0e6a17d
+    digest: 21f8e13ba21e4cb1033771eaa5d0b0624f09016a6df27893ca9ae8043b487aab
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -86503,9 +86678,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v2026.11.15
-    created: "2026-11-10T21:35:37.403870756Z"
+    created: "2026-12-15T11:35:29.380871415Z"
     description: ACE Service Gateway Presets
-    digest: 0bbbd4bb16b5eca1b017dbecd9ce04ce81fb16e874d2f92a2bd15a563ac5dea0
+    digest: fdba66f8f3d9adcff7e8a5847753604a03567865d7a0c2c1138d786948a7d9bb
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -87150,9 +87325,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v1
     appVersion: v0.0.2
-    created: "2026-11-10T21:35:37.404530619Z"
+    created: "2026-12-15T11:35:29.381566673Z"
     description: AppsCode SaaS Provider
-    digest: 39f4c9eea904df7aea592ab4bab7fa2c2a4e248fd965087d9a39643a102c65c4
+    digest: 5b6a6e3813de74a72a6ac6e9ceae92e87f5fbd9b7f6935cec5b3e07a78cf839b
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/stash/service-provider-icon.png
     maintainers:
@@ -87748,13 +87923,13 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v2026.11.15
-    created: "2026-11-10T21:35:37.417828443Z"
+    created: "2026-12-15T11:35:29.395363041Z"
     dependencies:
     - name: kubevault
       repository: oci://ghcr.io/appscode-charts
-      version: v2026.10.12
+      version: v2026.11.15
     description: ACE Centralized Vault Service
-    digest: bc65557027e18a378b96fc27de7ecef1f9a2b48646633c1a18f958f4a03c8242
+    digest: 0ba76afb3b3ec1735acb0b16d3c57f550cc766a8e58d6e2e03825c84b8223caa
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -88635,9 +88810,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v0.0.4
-    created: "2026-11-10T21:35:37.418313834Z"
+    created: "2026-12-15T11:35:29.395858358Z"
     description: A Helm chart for Kubernetes
-    digest: 83904b8bf4be28e703b57c11b04bbb41965fa73287de79043d3349b6285cbf01
+    digest: 708ffc3760f0a610f998d42cb772f1d5a932972fde76dbe3189d653a1cbe6c13
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -99976,9 +100151,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v2026.11.15
-    created: "2026-11-10T21:35:37.418709469Z"
+    created: "2026-12-15T11:35:29.396335213Z"
     description: Stash Presets
-    digest: 7654cfd08e09956ba9b5aef8e7765b6a84bd9db2b7a7f7fc78973b7eef44ff2f
+    digest: cbb9378fb670df7214e6262ab21751c9042252be19f05c00887cf2b8a45c7276
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -102144,6 +102319,78 @@ entries:
     urls:
     - https://charts.appscode.com/stable/trickster/trickster-v2022.06.14.tgz
     version: v2022.06.14
+  trust-console-api:
+  - apiVersion: v2
+    appVersion: v2026.11.15
+    created: "2026-12-15T11:35:29.397419322Z"
+    description: 'Trust Console hub: the API of the Trust Console'
+    digest: 8deb8e9ad917652a729d2d0f6f97c6fd5f612c5095a4ca609c526a93bb436f0c
+    home: https://github.com/appscode-cloud
+    icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: trust-console-api
+    sources:
+    - https://github.com/appscode-cloud
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/trust-console-api/trust-console-api-v2026.11.15.tgz
+    version: v2026.11.15
+  trust-console-ui:
+  - apiVersion: v2
+    appVersion: v2026.11.15
+    created: "2026-12-15T11:35:29.397923667Z"
+    description: Trust Console UI
+    digest: c21f63bda4089dade2c4216c18fa106c6a0bc73d1c1a5c75f85d0282ccd631c5
+    home: https://github.com/appscode-cloud
+    icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: trust-console-ui
+    sources:
+    - https://github.com/appscode-cloud
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/trust-console-ui/trust-console-ui-v2026.11.15.tgz
+    version: v2026.11.15
+  trustconsole:
+  - apiVersion: v2
+    appVersion: v2026.11.15
+    created: "2026-12-15T11:35:29.400312008Z"
+    dependencies:
+    - condition: trust-console-api.enabled
+      name: trust-console-api
+      repository: file://../trust-console-api
+      version: v2026.11.15
+    - condition: trust-console-ui.enabled
+      name: trust-console-ui
+      repository: file://../trust-console-ui
+      version: v2026.11.15
+    - condition: platform-ui.enabled
+      name: platform-ui
+      repository: file://../platform-ui
+      version: v2026.11.15
+    - condition: cluster-ui.enabled
+      name: cluster-ui
+      repository: file://../cluster-ui
+      version: v2026.11.15
+    description: Trust Console next to AKP v2 (identity mode v2_only), with iam on
+      one Casdoor, OpenFGA, Valkey and the platform UIs
+    digest: 2a322b3bc29cfaa456fb77e21908c7d288d8cf4134a72ac890b8f2d97651d518
+    home: https://github.com/appscode-cloud
+    icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: trustconsole
+    sources:
+    - https://github.com/appscode-cloud
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/trustconsole/trustconsole-v2026.11.15.tgz
+    version: v2026.11.15
   ui-presets:
   - apiVersion: v2
     appVersion: v2023.03.23
@@ -104271,9 +104518,9 @@ entries:
     version: v2026.11.30
   - apiVersion: v2
     appVersion: v2026.11.15
-    created: "2026-11-10T21:35:37.419010903Z"
+    created: "2026-12-15T11:35:29.400577305Z"
     description: A Helm chart for Kubernetes
-    digest: c42d0ed610e0cf8084a3c8f0f557f711eadaae9ca48c7428bce901f7c0f937d0
+    digest: b2002154662ade217e348ac11645c078e3bc4ec0bdf014df4904ed8c6ba608af
     home: https://github.com/appscode-cloud
     icon: https://cdn.appscode.com/images/products/bytebuilders/icons/android-icon-192x192.png
     maintainers:
@@ -104916,4 +105163,4 @@ entries:
     urls:
     - https://charts.appscode.com/stable/zookeeper-alerts/zookeeper-alerts-v2024.2.14.tgz
     version: v2024.2.14
-generated: "2026-12-15T10:23:25.169695409Z"
+generated: "2026-12-15T11:35:29.289025538Z"
