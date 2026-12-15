@@ -69994,6 +69994,27 @@ entries:
     version: v0.8.0
   kubevirt-cloud-controller-manager:
   - apiVersion: v2
+    appVersion: v0.3.0-ac
+    created: "2026-12-15T09:24:46.893135578Z"
+    description: A Helm chart for deploying Kubevirt Cloud Controller Manager
+    digest: d330d025c11cb98cc7e0d0add91cea99bf0391b76349edab131b36ac2ad1a06d
+    home: https://github.com/kontainercloud/cloud-provider-kubevirt
+    icon: https://cdn.appscode.com/images/products/kubed/icons/android-icon-192x192.png
+    keywords:
+    - kubevirt
+    - cloud-controller-manager
+    - kubernetes
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubevirt-cloud-controller-manager
+    sources:
+    - https://github.com/kontainercloud/cloud-provider-kubevirt
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubevirt-cloud-controller-manager/kubevirt-cloud-controller-manager-v0.3.0-ac.tgz
+    version: v0.3.0-ac
+  - apiVersion: v2
     appVersion: v0.2.0-ac
     created: "2026-12-09T08:44:37.705150889Z"
     description: A Helm chart for deploying Kubevirt Cloud Controller Manager
@@ -70017,7 +70038,7 @@ entries:
   kubevirt-infra-csi-driver:
   - apiVersion: v2
     appVersion: v0.1.0
-    created: "2026-12-09T08:44:37.705566932Z"
+    created: "2026-12-15T09:24:46.893530086Z"
     description: A Helm chart for KubeVirt infra csi-driver
     digest: b90c432628c27880b4be8930ffe44cbe87f09b8a5ab39f2e1d472ae9ee9bfecf
     home: https://github.com/kontainercloud/csi-driver
@@ -70035,7 +70056,7 @@ entries:
   kubevirt-tenant-csi-driver:
   - apiVersion: v2
     appVersion: v0.1.0
-    created: "2026-12-09T08:44:37.706021918Z"
+    created: "2026-12-15T09:24:46.893993189Z"
     description: A Helm chart for KubeVirt tenant csi-driver
     digest: 0faa19bde598f7d3fb05698c465e844af5a9f3690ecf71aeb96fe155b83bd5ca
     home: https://github.com/kontainercloud/csi-driver
@@ -70856,6 +70877,25 @@ entries:
     - https://charts.appscode.com/stable/license-proxyserver-user-roles/license-proxyserver-user-roles-v2025.1.17.tgz
     version: v2025.1.17
   loadbalancer-controller:
+  - apiVersion: v2
+    appVersion: v0.3.0-ac
+    created: "2026-12-15T09:24:46.904694695Z"
+    description: A Helm chart for the LoadBalancer Controller (loadbalancer-controller
+      + keepalived-grpc)
+    digest: 1e121e3c64f0c9bfe4342ed5570fab042427a9473f941eb340e28ff2733e430b
+    home: https://github.com/kontainercloud/installer
+    icon: https://cdn.appscode.com/images/products/kubed/icons/android-icon-192x192.png
+    kubeVersion: '>=1.34.0 <1.38.0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: loadbalancer-controller
+    sources:
+    - https://github.com/kontainercloud/installer
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/loadbalancer-controller/loadbalancer-controller-v0.3.0-ac.tgz
+    version: v0.3.0-ac
   - apiVersion: v2
     appVersion: v0.2.0-ac
     created: "2026-12-09T08:44:37.71570126Z"
@@ -74658,7 +74698,7 @@ entries:
   openstack-cinder-csi:
   - apiVersion: v2
     appVersion: v1.36.0
-    created: "2026-12-09T08:44:37.716424425Z"
+    created: "2026-12-15T09:24:46.905659625Z"
     description: Cinder CSI Chart for OpenStack
     digest: ff9603f83714ca1b40f27834ce38db6cfc29de6cf461a9d0f82aa22366612564
     home: https://github.com/kubernetes/cloud-provider-openstack
@@ -74674,6 +74714,23 @@ entries:
     - https://charts.appscode.com/stable/openstack-cinder-csi/openstack-cinder-csi-v0.1.0.tgz
     version: v0.1.0
   openstack-cloud-controller-manager:
+  - apiVersion: v2
+    appVersion: v0.3.0-ac
+    created: "2026-12-15T09:24:46.906232826Z"
+    description: Openstack Cloud Controller Manager Helm Chart
+    digest: 9e1eb22386d4a0d01a0a5d0fbe22bf1c31c59b5c639b7ce036542f9ac6c70c10
+    home: https://github.com/kontainercloud/cloud-provider-openstack
+    icon: https://object-storage-ca-ymq-1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-images-prod/openstack-logo/OpenStack-Logo-Vertical.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: openstack-cloud-controller-manager
+    sources:
+    - https://github.com/kontainercloud/cloud-provider-openstack
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/openstack-cloud-controller-manager/openstack-cloud-controller-manager-v0.3.0-ac.tgz
+    version: v0.3.0-ac
   - apiVersion: v2
     appVersion: v0.2.0-ac
     created: "2026-12-09T08:44:37.716911196Z"
@@ -104859,4 +104916,4 @@ entries:
     urls:
     - https://charts.appscode.com/stable/zookeeper-alerts/zookeeper-alerts-v2024.2.14.tgz
     version: v2024.2.14
-generated: "2026-12-14T15:26:43.438784022Z"
+generated: "2026-12-15T09:24:46.89269703Z"
