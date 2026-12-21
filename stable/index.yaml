@@ -14570,7 +14570,7 @@ entries:
   cluster-auth-agent:
   - apiVersion: v1
     appVersion: v0.5.1
-    created: "2026-11-16T10:22:06.773579657Z"
+    created: "2026-12-21T07:42:47.960062797Z"
     description: Cluster Auth Agent
     digest: 75be9c2a956acfae183d0f4fe8c7ff9723bdaceb8d13eada06a56e85057ce8a5
     home: https://github.com/kluster-manager/cluster-auth
@@ -14731,7 +14731,7 @@ entries:
   cluster-auth-manager:
   - apiVersion: v1
     appVersion: v0.5.1
-    created: "2026-11-16T10:22:06.77435913Z"
+    created: "2026-12-21T07:42:47.961304729Z"
     description: Cluster Auth Manager
     digest: 9592ce9ae211fa63a079cd20506d78f90f92bd634a2a73534cf1f8847c84b7bd
     home: https://github.com/kluster-manager/cluster-auth
@@ -15012,7 +15012,7 @@ entries:
   cluster-gateway:
   - apiVersion: v2
     appVersion: v1.12.1
-    created: "2026-11-16T10:22:06.774511791Z"
+    created: "2026-12-21T07:42:47.961523834Z"
     description: A Helm chart for Cluster-Gateway
     digest: fca5152d5ef747ddcef16f372f79408144288f7cd5f458c95cba37699b6b3500
     name: cluster-gateway
@@ -15104,7 +15104,7 @@ entries:
   cluster-gateway-manager:
   - apiVersion: v2
     appVersion: v1.12.1
-    created: "2026-11-16T10:22:06.77569152Z"
+    created: "2026-12-21T07:42:47.962103223Z"
     description: A Helm chart for Cluster-Gateway Addon-Manager
     digest: 01efa911cfd1c08106bd14b218df98405b28e47f3ae552c9677371eb8551d526
     name: cluster-gateway-manager
@@ -16053,7 +16053,7 @@ entries:
   cluster-manager-hub:
   - apiVersion: v2
     appVersion: v1.2.0
-    created: "2026-11-16T10:22:06.776242806Z"
+    created: "2026-12-21T07:42:47.962569705Z"
     description: A Helm chart for Open Cluster Manager Hub
     digest: 24a551b51a75b99b0f6b75d3f85cfe7028c6923dfa77da48c9bb3648a14cf9ee
     home: https://open-cluster-management.io
@@ -16166,7 +16166,7 @@ entries:
   cluster-manager-spoke:
   - apiVersion: v2
     appVersion: v1.2.0
-    created: "2026-11-16T10:22:06.776727904Z"
+    created: "2026-12-21T07:42:47.963068194Z"
     description: A Helm chart to join a spoke cluster to Open Cluster Manager Hub
     digest: 49f1441e357b8dac6403a16693f2f3b0785a912fd70c6f9adca9dd3d211dbca4
     home: https://open-cluster-management.io
@@ -17042,7 +17042,7 @@ entries:
   cluster-profile-manager:
   - apiVersion: v1
     appVersion: v0.14.0
-    created: "2026-11-16T10:22:06.777362071Z"
+    created: "2026-12-21T07:42:47.963799578Z"
     description: Cluster Profile Manager
     digest: 3b79e4ec0545a2f854e84259d27610728682453a49341dcfbd98b7dd895a84e4
     home: https://github.com/kluster-manager/cluster-profile
@@ -17262,7 +17262,7 @@ entries:
   cluster-proxy-manager:
   - apiVersion: v2
     appVersion: v0.10.1
-    created: "2026-11-16T10:22:06.777925296Z"
+    created: "2026-12-21T07:42:47.964744069Z"
     description: A Helm chart for Cluster-Proxy OCM Addon
     digest: 02648667ea58cf8721fb72db2034816288705790e46356bd5c11f6a3e360bdd2
     name: cluster-proxy-manager
@@ -21058,6 +21058,22 @@ entries:
     version: v2024.2.25
   fluxcd-manager:
   - apiVersion: v2
+    appVersion: v0.0.12
+    created: "2026-12-21T07:42:47.965875972Z"
+    description: Installs FluxCD in managed clusters
+    digest: 78afa66ceb42d436a6c543d613f14d8ab708fa0d749d0e8a619c9f788d5062a4
+    home: https://open-cluster-management.io
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: fluxcd-manager
+    sources:
+    - https://github.com/kluster-manager/installer
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/fluxcd-manager/fluxcd-manager-v2026.12.22.tgz
+    version: v2026.12.22
+  - apiVersion: v2
     appVersion: v0.0.11
     created: "2026-11-16T10:22:06.779602241Z"
     description: Installs FluxCD in managed clusters
@@ -23340,7 +23356,7 @@ entries:
   hub-cluster-robot:
   - apiVersion: v1
     appVersion: v0.0.1
-    created: "2026-11-16T10:22:06.779796884Z"
+    created: "2026-12-21T07:42:47.966055188Z"
     description: Hub Cluster Robot
     digest: c593f60acaa3bc9ed3777b38035a359946a82ae9b856c4591b839f79fc9c52af
     home: https://github.com/kluster-manager/cluster-auth
@@ -71077,7 +71093,7 @@ entries:
   managed-serviceaccount-manager:
   - apiVersion: v2
     appVersion: v0.10.0
-    created: "2026-11-16T10:22:06.780337856Z"
+    created: "2026-12-21T07:42:47.966620957Z"
     description: A Helm chart for Managed ServiceAccount Addon Manager
     digest: a6a16157f5df4aa44bec1f1a9e2a186cd88691901dc4c0c2dce81b5e21b0fd89
     name: managed-serviceaccount-manager
@@ -73828,7 +73844,7 @@ entries:
   multicluster-controlplane:
   - apiVersion: v2
     appVersion: v0.7.0
-    created: "2026-11-16T10:22:06.780610167Z"
+    created: "2026-12-21T07:42:47.966952288Z"
     description: A Helm chart for multicluster-controlplane
     digest: f6816691fd094c9b6da2bda8b6015416871d7976e6b5420ade481488b05cb710
     name: multicluster-controlplane
@@ -73869,7 +73885,7 @@ entries:
   multicluster-ingress-reader:
   - apiVersion: v2
     appVersion: v0.0.2
-    created: "2026-11-16T10:22:06.78081075Z"
+    created: "2026-12-21T07:42:47.967183982Z"
     description: A Helm chart for Kubernetes
     digest: a30a806a49082053cd303a22ffa55b7d41692be649db9231cce9c1249a77d251
     home: https://github.com/kluster-manager/installer
@@ -89542,7 +89558,7 @@ entries:
   spoke-cluster-addons:
   - apiVersion: v1
     appVersion: v0.0.3
-    created: "2026-11-16T10:22:06.781045356Z"
+    created: "2026-12-21T07:42:47.967481443Z"
     description: Spoke Cluster Addons
     digest: bbdcb998c44662185d45a020682d137e9c354fc3da211fa85ec6f44ff11eddce
     home: https://github.com/kluster-manager/cluster-proxy
@@ -105203,4 +105219,4 @@ entries:
     urls:
     - https://charts.appscode.com/stable/zookeeper-alerts/zookeeper-alerts-v2024.2.14.tgz
     version: v2024.2.14
-generated: "2026-12-20T09:36:34.391390844Z"
+generated: "2026-12-21T07:42:47.95897936Z"
