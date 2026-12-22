@@ -18650,7 +18650,7 @@ entries:
   crd-manager:
   - apiVersion: v2
     appVersion: v0.4.0
-    created: "2026-10-06T10:28:24.470354012Z"
+    created: "2026-12-22T16:52:12.290243772Z"
     description: A Helm chart for AppsCode SaaS Calalog
     digest: e83be0e7f541493be731ddf9b69f9182fe16ad85b44f96d3466c6426ed4a69f9
     home: https://github.com/appscode-cloud/crd-manager
@@ -21386,6 +21386,23 @@ entries:
     version: v2023.03.23
   gateway-api:
   - apiVersion: v2
+    appVersion: v17.6.0
+    created: "2026-12-22T16:52:12.293194999Z"
+    description: Kubernetes Gateway API
+    digest: 263a328349417ffa2de55d8137de2a3d432ff1dd6827cbebf7891e9119b738d6
+    home: https://gateway-api.sigs.k8s.io
+    icon: https://cdn.appscode.com/images/products/voyager/voyager-community-icon.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: gateway-api
+    sources:
+    - https://github.com/kubernetes-sigs/gateway-api
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/gateway-api/gateway-api-v2026.12.21.tgz
+    version: v2026.12.21
+  - apiVersion: v2
     appVersion: v1.5.1
     created: "2026-10-06T10:28:24.473183677Z"
     description: Kubernetes Gateway API
@@ -21507,7 +21524,7 @@ entries:
   gateway-converter:
   - apiVersion: v1
     appVersion: v0.0.1
-    created: "2026-10-06T10:28:24.473895953Z"
+    created: "2026-12-22T16:52:12.293828924Z"
     description: Gateway Converter by AppsCode
     digest: a6fb799cba3ca234b62faacfeb7cf903d7b7e768e5a930d1447cbeddecad30aa
     home: https://voyagermesh.com
@@ -102878,6 +102895,22 @@ entries:
     version: v2025.3.14
   voyager:
   - apiVersion: v1
+    appVersion: v17.6.0
+    created: "2026-12-22T16:52:12.296582622Z"
+    description: Voyager by AppsCode - Secure L7/L4 Ingress Controller for Kubernetes
+    digest: ff8d3553d725f38bed42182bb81c6ffc89b57c8d3c12ce27dd3048283b6aef1e
+    home: https://voyagermesh.com/
+    icon: https://cdn.appscode.com/images/products/voyager/icons/android-icon-192x192.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: voyager
+    sources:
+    - https://github.com/voyagermesh/voyager
+    urls:
+    - https://charts.appscode.com/stable/voyager/voyager-v2026.12.21.tgz
+    version: v2026.12.21
+  - apiVersion: v1
     appVersion: v17.5.0
     created: "2026-10-06T10:28:24.476097141Z"
     description: Voyager by AppsCode - Secure L7/L4 Ingress Controller for Kubernetes
@@ -103781,6 +103814,23 @@ entries:
     version: 0.1.0
   voyager-crds:
   - apiVersion: v2
+    appVersion: v17.6.0
+    created: "2026-12-22T16:52:12.297621797Z"
+    description: Voyager Custom Resource Definitions
+    digest: ed0a9f324035ad4fef5d7aa03d28d6ff29d989f700f46c39e39cb75603b550e8
+    home: https://voyager.com
+    icon: https://cdn.appscode.com/images/products/voyager/voyager-community-icon.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: voyager-crds
+    sources:
+    - https://github.com/voyagermesh
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/voyager-crds/voyager-crds-v2026.12.21.tgz
+    version: v2026.12.21
+  - apiVersion: v2
     appVersion: v17.5.0
     created: "2026-10-06T10:28:24.47797016Z"
     description: Voyager Custom Resource Definitions
@@ -104159,7 +104209,7 @@ entries:
       charts.openshift.io/name: voyager-gateway
     apiVersion: v2
     appVersion: v1.8.2
-    created: "2026-10-06T10:28:24.481050036Z"
+    created: "2026-12-22T16:52:12.300714567Z"
     dependencies:
     - condition: gateway-converter.enabled
       name: gateway-converter
@@ -105219,4 +105269,4 @@ entries:
     urls:
     - https://charts.appscode.com/stable/zookeeper-alerts/zookeeper-alerts-v2024.2.14.tgz
     version: v2024.2.14
-generated: "2026-12-22T13:37:45.371178933Z"
+generated: "2026-12-22T16:52:12.28945881Z"
