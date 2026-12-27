@@ -5,7 +5,7 @@ entries:
       charts.openshift.io/name: kubedb
     apiVersion: v2
     appVersion: 2026.12.15
-    created: "2026-12-24T08:36:38.426302218Z"
+    created: "2026-12-27T11:30:13.841425526Z"
     dependencies:
     - condition: petset.enabled
       name: petset
@@ -18,7 +18,7 @@ entries:
     - condition: sidekick.enabled
       name: sidekick
       repository: oci://ghcr.io/appscode-charts
-      version: v2026.6.22
+      version: v2026.12.9
     - condition: supervisor.enabled
       name: supervisor
       repository: oci://ghcr.io/appscode-charts
@@ -72,7 +72,7 @@ entries:
       repository: oci://ghcr.io/appscode-charts
       version: v2026.6.12
     description: KubeDB by AppsCode - Production ready databases on Kubernetes
-    digest: 7cc3180302ad20fd67bff641962a8627ea895f5715ca51cd3fa9cbad8d1c42bd
+    digest: fd65da0c05e55999eb609c4ed95f1ffc7e3e5f5ae071c05ef1908853d2f5efa6
     home: https://kubedb.com
     icon: https://cdn.appscode.com/images/products/kubedb/kubedb-icon.png
     kubeVersion: '>=1.26.0-0'
@@ -1106,4 +1106,4 @@ entries:
     urls:
     - https://charts.appscode.com/strict/kubedb/kubedb-2026.2.26.tgz
     version: 2026.2.26
-generated: "2026-12-24T08:36:38.39410913Z"
+generated: "2026-12-27T11:30:13.816944662Z"
