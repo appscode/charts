@@ -18649,6 +18649,23 @@ entries:
     version: v2024.12.18
   crd-manager:
   - apiVersion: v2
+    appVersion: v0.5.0
+    created: "2026-12-28T09:15:44.494645372Z"
+    description: A Helm chart for AppsCode SaaS Calalog
+    digest: f35c770cbe850ab721a662038595f3d0f28afd775cbd08765c2dc62706c39dc9
+    home: https://github.com/appscode-cloud/crd-manager
+    icon: https://cdn.appscode.com/images/products/searchlight/icons/android-icon-192x192.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: crd-manager
+    sources:
+    - https://github.com/appscode-cloud/crd-manager
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/crd-manager/crd-manager-v2026.12.28.tgz
+    version: v2026.12.28
+  - apiVersion: v2
     appVersion: v0.4.0
     created: "2026-12-22T16:52:12.290243772Z"
     description: A Helm chart for AppsCode SaaS Calalog
@@ -21387,7 +21404,7 @@ entries:
   gateway-api:
   - apiVersion: v2
     appVersion: v17.6.0
-    created: "2026-12-22T16:52:12.293194999Z"
+    created: "2026-12-28T09:15:44.496673159Z"
     description: Kubernetes Gateway API
     digest: 263a328349417ffa2de55d8137de2a3d432ff1dd6827cbebf7891e9119b738d6
     home: https://gateway-api.sigs.k8s.io
@@ -21524,7 +21541,7 @@ entries:
   gateway-converter:
   - apiVersion: v1
     appVersion: v0.0.1
-    created: "2026-12-22T16:52:12.293828924Z"
+    created: "2026-12-28T09:15:44.497853591Z"
     description: Gateway Converter by AppsCode
     digest: a6fb799cba3ca234b62faacfeb7cf903d7b7e768e5a930d1447cbeddecad30aa
     home: https://voyagermesh.com
@@ -102916,9 +102933,9 @@ entries:
   voyager:
   - apiVersion: v1
     appVersion: v17.6.0
-    created: "2026-12-22T16:52:12.296582622Z"
+    created: "2026-12-28T09:15:44.499589184Z"
     description: Voyager by AppsCode - Secure L7/L4 Ingress Controller for Kubernetes
-    digest: ff8d3553d725f38bed42182bb81c6ffc89b57c8d3c12ce27dd3048283b6aef1e
+    digest: ec37e6374c1c5e87420d82e70807bde9ccefa26a9bc104882abf8662c23ffe12
     home: https://voyagermesh.com/
     icon: https://cdn.appscode.com/images/products/voyager/icons/android-icon-192x192.png
     maintainers:
@@ -103835,7 +103852,7 @@ entries:
   voyager-crds:
   - apiVersion: v2
     appVersion: v17.6.0
-    created: "2026-12-22T16:52:12.297621797Z"
+    created: "2026-12-28T09:15:44.500775111Z"
     description: Voyager Custom Resource Definitions
     digest: ed0a9f324035ad4fef5d7aa03d28d6ff29d989f700f46c39e39cb75603b550e8
     home: https://voyager.com
@@ -104225,6 +104242,39 @@ entries:
     - https://charts.appscode.com/stable/voyager-crds/voyager-crds-v2021.04.24-rc.0.tgz
     version: v2021.04.24-rc.0
   voyager-gateway:
+  - annotations:
+      charts.openshift.io/name: voyager-gateway
+    apiVersion: v2
+    appVersion: v1.8.2-tc
+    created: "2026-12-28T09:15:44.502965687Z"
+    dependencies:
+    - condition: gateway-converter.enabled
+      name: gateway-converter
+      repository: file://../gateway-converter
+      version: v2024.8.30
+    - condition: crd-manager.enabled
+      name: crd-manager
+      repository: file://../crd-manager
+      version: v2026.12.28
+    description: The Helm chart for Voyager Gateway
+    digest: 753218d22d8465a1c7e0adb7e0676a71ab4fbba4861866c5469468f819e99a23
+    home: https://gateway.voyagermesh.com/
+    keywords:
+    - gateway-api
+    - envoyproxy
+    - envoy-gateway
+    - eg
+    kubeVersion: '>=1.28.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: voyager-gateway
+    sources:
+    - https://github.com/voyagermesh/gateway
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/voyager-gateway/voyager-gateway-v2026.12.28.tgz
+    version: v2026.12.28
   - annotations:
       charts.openshift.io/name: voyager-gateway
     apiVersion: v2
@@ -105289,4 +105339,4 @@ entries:
     urls:
     - https://charts.appscode.com/stable/zookeeper-alerts/zookeeper-alerts-v2024.2.14.tgz
     version: v2024.2.14
-generated: "2026-12-27T11:29:49.104063241Z"
+generated: "2026-12-28T09:15:44.494001371Z"
