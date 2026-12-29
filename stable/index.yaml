@@ -64848,6 +64848,51 @@ entries:
   - annotations:
       charts.openshift.io/name: kubevault
     apiVersion: v2
+    appVersion: v2026.12.31
+    created: "2026-12-29T16:09:12.997509288Z"
+    dependencies:
+    - condition: kubevault-crds.enabled
+      name: kubevault-crds
+      repository: file://../kubevault-crds
+      version: v2026.12.31
+    - condition: kubevault-crd-manager.enabled
+      name: kubevault-crd-manager
+      repository: file://../kubevault-crd-manager
+      version: v0.4.0
+    - condition: kubevault-catalog.enabled
+      name: kubevault-catalog
+      repository: file://../kubevault-catalog
+      version: v2026.12.31
+    - condition: kubevault-operator.enabled
+      name: kubevault-operator
+      repository: file://../kubevault-operator
+      version: v0.28.0
+    - condition: kubevault-webhook-server.enabled
+      name: kubevault-webhook-server
+      repository: file://../kubevault-webhook-server
+      version: v0.28.0
+    - condition: ace-user-roles.enabled
+      name: ace-user-roles
+      repository: oci://ghcr.io/appscode-charts
+      version: v2026.6.12
+    description: KubeVault by AppsCode - HashiCorp Vault operator for Kubernetes
+    digest: e67a89c4411913c7d29da4dc9f9cefcd7b18a6919db8c49fc73ef368c5af5f1b
+    home: https://kubevault.com
+    icon: https://cdn.appscode.com/images/products/kubevault/kubevault-icon.png
+    kubeVersion: '>=1.28.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubevault
+    sources:
+    - https://github.com/kubevault
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubevault/kubevault-v2026.12.31.tgz
+    version: v2026.12.31
+  - annotations:
+      charts.openshift.io/name: kubevault
+    apiVersion: v2
     appVersion: v2026.11.15
     created: "2026-11-16T07:51:09.164827247Z"
     dependencies:
@@ -66109,6 +66154,22 @@ entries:
     version: v2021.07.14-rc.0
   kubevault-catalog:
   - apiVersion: v1
+    appVersion: v2026.12.31
+    created: "2026-12-29T16:09:12.997744222Z"
+    description: KubeVault Catalog by AppsCode - Catalog for KubeVault supported versions
+    digest: d47ab91aaa88f416354858c1a4aff5a73bff0d7b38bf82900d1fb765b3ac227f
+    home: https://kubevault.com
+    icon: https://cdn.appscode.com/images/products/kubevault/icons/android-icon-192x192.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubevault-catalog
+    sources:
+    - https://github.com/kubevault
+    urls:
+    - https://charts.appscode.com/stable/kubevault-catalog/kubevault-catalog-v2026.12.31.tgz
+    version: v2026.12.31
+  - apiVersion: v1
     appVersion: v2026.11.15
     created: "2026-11-16T07:51:09.165249366Z"
     description: KubeVault Catalog by AppsCode - Catalog for KubeVault supported versions
@@ -66837,6 +66898,25 @@ entries:
   - annotations:
       charts.openshift.io/name: kubevault-certified-crds
     apiVersion: v2
+    appVersion: v2026.12.31
+    created: "2026-12-29T16:09:12.999594421Z"
+    description: Chart containing only CRDs from kubevault chart
+    digest: e482b6def57a5a39598f3d484a8aeb4e27a56d0f85cf8e6e021fc9108f68c321
+    home: https://kubevault.com
+    icon: https://cdn.appscode.com/images/products/kubevault/kubevault-icon.png
+    kubeVersion: '>=1.28.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubevault-certified-crds
+    sources:
+    - https://github.com/kubevault
+    urls:
+    - https://charts.appscode.com/stable/kubevault-certified-crds/kubevault-certified-crds-2026.12.31.tgz
+    version: 2026.12.31
+  - annotations:
+      charts.openshift.io/name: kubevault-certified-crds
+    apiVersion: v2
     appVersion: v2026.11.15
     created: "2026-11-16T07:51:09.168801782Z"
     description: Chart containing only CRDs from kubevault chart
@@ -67009,6 +67089,25 @@ entries:
   - annotations:
       charts.openshift.io/name: kubevault-crd-manager
     apiVersion: v2
+    appVersion: v0.4.0
+    created: "2026-12-29T16:09:13.000111972Z"
+    description: KubeVault CRD Manager by AppsCode
+    digest: 68540ca91203aec9c840dfa623855289006e39ba50eef7df4bb496dd1612e27b
+    home: https://kubevault.com
+    icon: https://cdn.appscode.com/images/products/kubevault/icons/android-icon-192x192.png
+    kubeVersion: '>=1.26.0-0'
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubevault-crd-manager
+    sources:
+    - https://github.com/kubevault
+    urls:
+    - https://charts.appscode.com/stable/kubevault-crd-manager/kubevault-crd-manager-v0.4.0.tgz
+    version: v0.4.0
+  - annotations:
+      charts.openshift.io/name: kubevault-crd-manager
+    apiVersion: v2
     appVersion: v0.3.0
     created: "2026-11-16T07:51:09.170084008Z"
     description: KubeVault CRD Manager by AppsCode
@@ -67026,6 +67125,23 @@ entries:
     - https://charts.appscode.com/stable/kubevault-crd-manager/kubevault-crd-manager-v0.3.0.tgz
     version: v0.3.0
   kubevault-crds:
+  - apiVersion: v2
+    appVersion: v2026.12.31
+    created: "2026-12-29T16:09:13.002524539Z"
+    description: KubeVault Custom Resource Definitions
+    digest: eb4930cf02a98a1301bc21c81055165b01eaaaa7f5766747cdd2272079480d55
+    home: https://kubevault.com
+    icon: https://cdn.appscode.com/images/products/kubevault/icons/android-icon-192x192.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubevault-crds
+    sources:
+    - https://github.com/kubevault
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubevault-crds/kubevault-crds-v2026.12.31.tgz
+    version: v2026.12.31
   - apiVersion: v2
     appVersion: v2026.11.15
     created: "2026-11-16T07:51:09.171387581Z"
@@ -67640,6 +67756,23 @@ entries:
     version: v0.4.0-beta.0
   kubevault-grafana-dashboards:
   - apiVersion: v2
+    appVersion: v2026.12.31
+    created: "2026-12-29T16:09:13.002845062Z"
+    description: A Helm chart for kubevault-grafana-dashboards by AppsCode
+    digest: 68a09bbc18850c3e7f7f62716f4e2c2baf1b1e647ed64f05cff990db3ac082eb
+    home: https://github.com/kubevault
+    icon: https://cdn.appscode.com/images/products/kubevault/kubevault-icon.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubevault-grafana-dashboards
+    sources:
+    - https://github.com/kubevault/installer
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubevault-grafana-dashboards/kubevault-grafana-dashboards-v2026.12.31.tgz
+    version: v2026.12.31
+  - apiVersion: v2
     appVersion: v2026.11.15
     created: "2026-11-16T07:51:09.171727185Z"
     description: A Helm chart for kubevault-grafana-dashboards by AppsCode
@@ -68014,6 +68147,23 @@ entries:
     - https://charts.appscode.com/stable/kubevault-grafana-dashboards/kubevault-grafana-dashboards-v2023.03.03.tgz
     version: v2023.03.03
   kubevault-metrics:
+  - apiVersion: v2
+    appVersion: v2026.12.31
+    created: "2026-12-29T16:09:13.002970862Z"
+    description: KubeVault State Metrics
+    digest: 53516eabf93ff5c45288199f983b4ad1f09359c3a8cacb06ce5de2b98a0c3dce
+    home: https://kubevault.com
+    icon: https://cdn.appscode.com/images/products/kubevault/kubevault-community-icon.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubevault-metrics
+    sources:
+    - https://github.com/kubevault
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubevault-metrics/kubevault-metrics-v2026.12.31.tgz
+    version: v2026.12.31
   - apiVersion: v2
     appVersion: v2026.11.15
     created: "2026-11-16T07:51:09.17206723Z"
@@ -68560,6 +68710,22 @@ entries:
     version: v2021.10.11
   kubevault-operator:
   - apiVersion: v1
+    appVersion: v0.28.0
+    created: "2026-12-29T16:09:13.004302549Z"
+    description: KubeVault Operator by AppsCode - HashiCorp Vault operator for Kubernetes
+    digest: 44a5876fd9d4b7ab189402c83821a0821cfbd7cbdc55683d33270d855df312c2
+    home: https://kubevault.com
+    icon: https://cdn.appscode.com/images/products/kubevault/icons/android-icon-192x192.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubevault-operator
+    sources:
+    - https://github.com/kubevault
+    urls:
+    - https://charts.appscode.com/stable/kubevault-operator/kubevault-operator-v0.28.0.tgz
+    version: v0.28.0
+  - apiVersion: v1
     appVersion: v0.27.0
     created: "2026-11-16T07:51:09.174543558Z"
     description: KubeVault Operator by AppsCode - HashiCorp Vault operator for Kubernetes
@@ -69104,6 +69270,36 @@ entries:
     - https://charts.appscode.com/stable/kubevault-operator/kubevault-operator-v0.4.0-rc.0.tgz
     version: v0.4.0-rc.0
   kubevault-opscenter:
+  - apiVersion: v2
+    appVersion: v2026.12.31
+    created: "2026-12-29T16:09:13.005632295Z"
+    dependencies:
+    - condition: kubevault-metrics.enabled
+      name: kubevault-metrics
+      repository: file://../kubevault-metrics
+      version: v2026.12.31
+    - condition: kubevault-grafana-dashboards.enabled
+      name: kubevault-grafana-dashboards
+      repository: file://../kubevault-grafana-dashboards
+      version: v2026.12.31
+    - condition: ace-user-roles.enabled
+      name: ace-user-roles
+      repository: oci://ghcr.io/appscode-charts
+      version: v2026.6.12
+    description: KubeVault Opscenter by AppsCode
+    digest: 24770fbeb8c4187925e8d68041e7768c10f6b18dd2b90c9b851792ff7dacf2d5
+    home: https://kubevault.com
+    icon: https://cdn.appscode.com/images/products/kubevault/kubevault-icon.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubevault-opscenter
+    sources:
+    - https://github.com/kubevault
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/kubevault-opscenter/kubevault-opscenter-v2026.12.31.tgz
+    version: v2026.12.31
   - apiVersion: v2
     appVersion: v2026.11.15
     created: "2026-11-16T07:51:09.175346553Z"
@@ -69729,6 +69925,22 @@ entries:
     - https://charts.appscode.com/stable/kubevault-opscenter/kubevault-opscenter-v2023.03.03.tgz
     version: v2023.03.03
   kubevault-webhook-server:
+  - apiVersion: v1
+    appVersion: v0.28.0
+    created: "2026-12-29T16:09:13.007506701Z"
+    description: KubeVault Webhook Server by AppsCode
+    digest: dd06b0540aa499749e95031918ec8aa5f03ee7e63fbc4ae7ecd657d76553da93
+    home: https://kubevault.com
+    icon: https://cdn.appscode.com/images/products/kubevault/kubevault-community-icon.png
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: kubevault-webhook-server
+    sources:
+    - https://github.com/kubevault
+    urls:
+    - https://charts.appscode.com/stable/kubevault-webhook-server/kubevault-webhook-server-v0.28.0.tgz
+    version: v0.28.0
   - apiVersion: v1
     appVersion: v0.27.0
     created: "2026-11-16T07:51:09.177209773Z"
@@ -105379,4 +105591,4 @@ entries:
     urls:
     - https://charts.appscode.com/stable/zookeeper-alerts/zookeeper-alerts-v2024.2.14.tgz
     version: v2024.2.14
-generated: "2026-12-29T06:23:50.640909898Z"
+generated: "2026-12-29T16:09:12.989343156Z"
