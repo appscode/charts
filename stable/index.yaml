@@ -14331,6 +14331,46 @@ entries:
     version: v2026.3.30
   cloud-platform:
   - apiVersion: v2
+    appVersion: v0.5.1
+    created: "2027-01-01T03:19:56.132752691Z"
+    dependencies:
+    - condition: gateway-api.enabled
+      name: gateway-api
+      repository: oci://ghcr.io/appscode-charts
+      version: v2025.3.14
+    - condition: cert-manager.enabled
+      name: cert-manager
+      repository: oci://ghcr.io/appscode-charts
+      version: v1.19.2
+    - condition: service-gateway.enabled
+      name: service-gateway
+      repository: oci://ghcr.io/appscode-charts
+      version: v2026.2.16
+    - condition: cadence.enabled
+      name: cadence
+      repository: https://cadence-workflow.github.io/cadence-charts
+      version: 1.1.0
+    - condition: casdoor.enabled
+      name: casdoor
+      repository: oci://ghcr.io/casdoor/helm-charts
+      version: 4.29.0
+    description: Cloud Platform full-stack Helm chart - backend, Cadence, Casdoor,
+      PostgreSQL, Redis, and UI
+    digest: 594f2705bd4d88e41748808a80617dddd499e37ab59e9509b485bac938b11534
+    home: https://github.com/appscode-cloud/cloud-platform
+    keywords:
+    - cloud-platform
+    - cadence
+    - casdoor
+    maintainers:
+    - email: support@appscode.com
+      name: appscode
+    name: cloud-platform
+    type: application
+    urls:
+    - https://charts.appscode.com/stable/cloud-platform/cloud-platform-v0.5.1.tgz
+    version: v0.5.1
+  - apiVersion: v2
     appVersion: v0.5.0
     created: "2026-12-29T02:11:45.507617568Z"
     dependencies:
@@ -105591,4 +105631,4 @@ entries:
     urls:
     - https://charts.appscode.com/stable/zookeeper-alerts/zookeeper-alerts-v2024.2.14.tgz
     version: v2024.2.14
-generated: "2026-12-30T05:43:49.829949698Z"
+generated: "2027-01-01T03:19:56.102562978Z"
